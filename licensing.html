@@ -97,16 +97,228 @@ window.addEventListener('mousemove', loadGA, { once:true });
 
 
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b1115;color:#f4f2e9;font-family:Arial,Helvetica,sans-serif;line-height:1.7}a{color:#e6c975}a:focus-visible,summary:focus-visible{outline:3px solid #e6c975;outline-offset:5px}header{border-bottom:1px solid #ffffff20;background:#0b1115}.lic-nav{max-width:1120px;margin:auto;padding:19px 24px;display:flex;gap:25px;align-items:center;flex-wrap:wrap}.lic-nav a{text-decoration:none;color:#d2dadb;font-size:14px}.lic-nav .lic-brand{margin-right:auto;font-weight:bold;color:#fff;font-size:18px}.prototype-note{background:#263238;text-align:center;padding:8px 16px;font-size:12px;color:#d8e3df}.lic-wrap{max-width:1100px;margin:auto;padding:0 24px}.lic-hero{padding:76px 0 54px;max-width:860px}.lic-eyebrow{color:#e6c975;text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:700}h1{font-family:Georgia,serif;font-size:clamp(38px,6vw,68px);line-height:1.12;letter-spacing:-.025em;margin:20px 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,38px);line-height:1.25;margin:10px 0 20px}h3{font-size:19px;line-height:1.35;margin:0 0 12px}.lic-lead{font-size:20px;color:#c2ced0;max-width:760px}.muted,.lic-jp{color:#aebfc3}.lic-jp{font-size:14px}.lic-actions{display:flex;flex-wrap:wrap;gap:12px;margin:25px 0}.lic-button{display:inline-block;padding:12px 20px;border:1px solid #7a9695;border-radius:8px;text-decoration:none;font-weight:bold;color:#dce9e6}.lic-button.lic-primary{background:#e6c975;border-color:#e6c975;color:#101718}.lic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.lic-grid.lic-two{grid-template-columns:repeat(2,minmax(0,1fr))}.lic-card{padding:26px;background:#132027;border:1px solid #ffffff16;border-radius:14px}.lic-card p{color:#b9c8cc;margin-bottom:0}.lic-card .lic-button{margin-top:20px}.lic-benefits{border-top:1px solid #ffffff22;border-bottom:1px solid #ffffff22;padding:25px 0}.lic-benefits .lic-card{border:0;background:none;padding:10px 18px 10px 0}.lic-benefits h3{font-size:17px}.lic-section{padding:60px 0;border-bottom:1px solid #ffffff15;scroll-margin-top:20px}.lic-section-intro{max-width:780px;color:#bdcbce}.lic-comparison{width:100%;height:auto;border-radius:14px;display:block;margin:28px 0 12px}.lic-small{font-size:13px;color:#aebfc3}.lic-tag{display:inline-block;color:#e6c975;font-size:11px;font-weight:bold;letter-spacing:.1em;margin-bottom:14px}.lic-price{font-size:32px;color:#fff;margin:8px 0}.lic-price small{font-size:14px;font-weight:normal;color:#b9c8cc}.lic-plans .lic-card{display:flex;flex-direction:column}.lic-plans ul{padding-left:20px;color:#c2cfd2;font-size:14px}.lic-plans .lic-button{margin-top:auto;text-align:center}.lic-plans .lic-featured{border-color:#e6c975}.lic-step{color:#e6c975;font-family:Georgia,serif;font-size:30px;margin-bottom:15px}details{border-bottom:1px solid #ffffff1d;padding:19px 0}summary{cursor:pointer;font-weight:bold;font-size:16px}details p{color:#b9c8cc;max-width:850px}.lic-foot{padding:34px 24px;text-align:center;font-size:13px;color:#aebfc3}.lic-foot a{margin:0 8px}.lic-callout{border-left:3px solid #e6c975;padding:10px 20px;background:#18252a;margin:25px 0}.lic-end{text-align:center;padding:60px 0}.lic-end p{color:#b9c8cc}#generator-container{margin-top:24px}.lic-storeline{font-size:15px;color:#c2ced0}@media(max-width:700px){.lic-grid,.lic-grid.lic-two{grid-template-columns:1fr}.lic-hero{padding-top:44px}.lic-section{padding:40px 0}.lic-nav{gap:13px;padding:15px 20px}.lic-nav .lic-brand{width:100%}.lic-wrap{padding:0 20px}.lic-actions .lic-button{width:100%;text-align:center}.lic-benefits .lic-card{padding:10px 0}.lic-comparison{border-radius:7px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b1115;color:#f4f2e9;font-family:Arial,Helvetica,sans-serif;line-height:1.7}a{color:#e6c975}a:focus-visible,summary:focus-visible{outline:3px solid #e6c975;outline-offset:5px}.prototype-note{background:#263238;text-align:center;padding:8px 16px;font-size:12px;color:#d8e3df}.lic-wrap{max-width:1100px;margin:auto;padding:0 24px}.lic-hero{padding:76px 0 54px;max-width:860px}.lic-eyebrow{color:#e6c975;text-transform:uppercase;letter-spacing:.15em;font-size:12px;font-weight:700}h1{font-family:Georgia,serif;font-size:clamp(38px,6vw,68px);line-height:1.12;letter-spacing:-.025em;margin:20px 0}h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,38px);line-height:1.25;margin:10px 0 20px}h3{font-size:19px;line-height:1.35;margin:0 0 12px}.lic-lead{font-size:20px;color:#c2ced0;max-width:760px}.muted,.lic-jp{color:#aebfc3}.lic-jp{font-size:14px}.lic-actions{display:flex;flex-wrap:wrap;gap:12px;margin:25px 0}.lic-button{display:inline-block;padding:12px 20px;border:1px solid #7a9695;border-radius:8px;text-decoration:none;font-weight:bold;color:#dce9e6}.lic-button.lic-primary{background:#e6c975;border-color:#e6c975;color:#101718}.lic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.lic-grid.lic-two{grid-template-columns:repeat(2,minmax(0,1fr))}.lic-card{padding:26px;background:#132027;border:1px solid #ffffff16;border-radius:14px}.lic-card p{color:#b9c8cc;margin-bottom:0}.lic-card .lic-button{margin-top:20px}.lic-benefits{border-top:1px solid #ffffff22;border-bottom:1px solid #ffffff22;padding:25px 0}.lic-benefits .lic-card{border:0;background:none;padding:10px 18px 10px 0}.lic-benefits h3{font-size:17px}.lic-section{padding:60px 0;border-bottom:1px solid #ffffff15;scroll-margin-top:20px}.lic-section-intro{max-width:780px;color:#bdcbce}.lic-comparison{width:100%;height:auto;border-radius:14px;display:block;margin:28px 0 12px}.lic-small{font-size:13px;color:#aebfc3}.lic-tag{display:inline-block;color:#e6c975;font-size:11px;font-weight:bold;letter-spacing:.1em;margin-bottom:14px}.lic-price{font-size:32px;color:#fff;margin:8px 0}.lic-price small{font-size:14px;font-weight:normal;color:#b9c8cc}.lic-plans .lic-card{display:flex;flex-direction:column}.lic-plans ul{padding-left:20px;color:#c2cfd2;font-size:14px}.lic-plans .lic-button{margin-top:auto;text-align:center}.lic-plans .lic-featured{border-color:#e6c975}.lic-step{color:#e6c975;font-family:Georgia,serif;font-size:30px;margin-bottom:15px}details{border-bottom:1px solid #ffffff1d;padding:19px 0}summary{cursor:pointer;font-weight:bold;font-size:16px}details p{color:#b9c8cc;max-width:850px}.lic-foot{padding:34px 24px;text-align:center;font-size:13px;color:#aebfc3}.lic-foot a{margin:0 8px}.lic-callout{border-left:3px solid #e6c975;padding:10px 20px;background:#18252a;margin:25px 0}.lic-end{text-align:center;padding:60px 0}.lic-end p{color:#b9c8cc}#generator-container{margin-top:24px}.lic-storeline{font-size:15px;color:#c2ced0}@media(max-width:700px){.lic-grid,.lic-grid.lic-two{grid-template-columns:1fr}.lic-hero{padding-top:44px}.lic-section{padding:40px 0}.lic-wrap{padding:0 20px}.lic-actions .lic-button{width:100%;text-align:center}.lic-benefits .lic-card{padding:10px 0}.lic-comparison{border-radius:7px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style><style>
 .lic-page-nav{display:flex;gap:10px 24px;flex-wrap:wrap;padding:0 0 28px;font-size:14px}.lic-page-nav a{text-decoration:none;color:#bed2d4}.lic-page-nav a:hover{text-decoration:underline}.lic-process-flow{list-style:none;padding:0;margin:30px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:steps}.lic-process-flow li{position:relative;background:#14252b;border-top:3px solid #7fb9ac;border-radius:5px 5px 12px 12px;padding:24px 20px}.lic-process-flow .lic-step{display:block;font-size:36px;line-height:1;margin-bottom:22px}.lic-process-flow p{font-size:15px;color:#bdcbce}.lic-process-flow h3{font-size:18px}.lic-proof-layout{display:grid;grid-template-columns:1fr 1.3fr;gap:36px;align-items:center}.lic-proof-list{color:#bdcbce;padding-left:20px}.lic-certificate-figure{margin:0;min-width:0}.lic-certificate-button{width:100%;padding:0;background:#14252b;border:1px solid #e6c97555;border-radius:12px;overflow:hidden;cursor:zoom-in;color:#e6c975;font:inherit}.lic-certificate-button img{display:block;width:100%;height:auto}.lic-certificate-button span{display:block;padding:9px;font-size:14px}.lic-certificate-figure figcaption{margin-top:12px}.lic-guide-card{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid #ffffff22;border-radius:12px;background:#132027;text-decoration:none}.lic-guide-card:hover{border-color:#e6c975}.lic-guide-card strong{font-size:18px;color:#ece9df}.lic-guide-card span{color:#b9c8cc;font-size:14px}.lic-guide-card .lic-guide-arrow{color:#e6c975;margin-top:auto}.lic-more-guides{margin-top:18px}.lic-more-guides .lic-grid{margin-top:24px}button:focus-visible{outline:3px solid #e6c975;outline-offset:4px}dialog{background:#0b1115;color:#fff;border:1px solid #7a9695;border-radius:14px;width:min(1400px,96vw);max-height:94dvh;padding:16px}dialog::backdrop{background:#000c}dialog img{display:block;width:100%;height:auto}dialog .lic-dialog-tools{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:12px}dialog button{font:inherit;padding:8px 18px;background:#e6c975;color:#101718;border:0;border-radius:6px;cursor:pointer}@media(max-width:850px){.lic-process-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.lic-proof-layout{grid-template-columns:1fr}}@media(max-width:500px){.lic-process-flow{grid-template-columns:1fr}.lic-process-flow li{padding:20px}.lic-process-flow .lic-step{float:left;margin:0 20px 20px 0}.lic-page-nav{gap:10px 18px;font-size:13px}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://nanashino-chan.github.io/site/licensing.html#webpage", "url": "https://nanashino-chan.github.io/site/licensing.html", "name": "Lo-Fi Music Licensing for Videos & Brands | Nanashino-chan", "inLanguage": "en", "description": "License original Lo-Fi music without a subscription. Preview tracks, choose your project license and use the music within your purchased scope."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nanashino-chan.github.io/site/"}, {"@type": "ListItem", "position": 2, "name": "Music Licensing", "item": "https://nanashino-chan.github.io/site/licensing.html"}]}, {"@type": "FAQPage", "@id": "https://nanashino-chan.github.io/site/licensing.html#faq", "mainEntity": [{"@type": "Question", "name": "Do I need a license for a personal social post?", "acceptedAnswer": {"@type": "Answer", "text": "For personal, non-commercial posts using Nanashino-chan tracks through an available Instagram, Facebook or TikTok music library, no additional license purchase from Nanashino-chan is required. Follow the platform’s rules. This does not cover standalone redistribution, external editing or commercial use."}}, {"@type": "Question", "name": "Is this a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No subscription to Nanashino-chan is required. You purchase a license for its stated scope and term. A fixed-term license is not perpetual; extending the term or expanding the use may require an additional purchase."}}, {"@type": "Question", "name": "Are business posts and paid ads the same plan?", "acceptedAnswer": {"@type": "Answer", "text": "No. For our licensing plans, business and brand use is commercial use. Ordinary non-ad online content and paid advertising have different plan scopes. CSR and nonprofit projects can be discussed individually."}}, {"@type": "Question", "name": "How do I obtain the audio?", "acceptedAnswer": {"@type": "Answer", "text": "For in-app posts, use a music library that permits your intended use. For external editing, confirm an approved audio source before purchasing the license. Audio files are not included unless the product expressly says so. Streaming access or buying a recording does not by itself grant the required project license."}}, {"@type": "Question", "name": "Can I start immediately after payment?", "acceptedAnswer": {"@type": "Answer", "text": "Use can begin after payment and completion of any track registration or approval required by the selected product. Check the start date, track coverage and project scope in the product terms. Custom projects follow the agreed written terms."}}, {"@type": "Question", "name": "What happens if I receive a copyright claim?", "acceptedAnswer": {"@type": "Answer", "text": "Keep your receipt and License Certificate PDF. If a claim appears, contact us with the order details, track title or ISRC, video URL and claim screenshot. Support is available for licensed use within scope; a license does not guarantee that automated platform claims will never occur."}}, {"@type": "Question", "name": "Does a license transfer ownership?", "acceptedAnswer": {"@type": "Answer", "text": "No. Copyright and master ownership remain with the rights holder. The license does not allow standalone resale, redistribution, claiming authorship or registering the recording in your own Content ID account."}}, {"@type": "Question", "name": "What happens if music is used in advertising without the required license?", "acceptedAnswer": {"@type": "Answer", "text": "Without the necessary permission, platform rules or a rights-holder complaint may result in muted audio, removal of the video or interruption of distribution. Music being available when a video is published does not guarantee continued use. Nanashino-chan does not tolerate unauthorized advertising use by advertisers, advertising agencies or production companies. When unauthorized use is confirmed, we may request that the use stop and submit a copyright infringement notice to the relevant platform, as appropriate. Before publishing an advertisement, confirm that your license covers the intended use. If you are unsure, contact us with the track title and a brief description of your advertisement."}}, {"@type": "Question", "name": "Where can I follow Nanashino-chan’s latest activity?", "acceptedAnswer": {"@type": "Answer", "text": "Follow our official accounts for new music and videos, website updates and creative work. YouTube , Instagram and TikTok : music videos and short-form videos. LinkedIn : music and licensing initiatives, project updates and activity reports. X and Bluesky : announcements and updates on our creative work. With prior agreement, projects may be featured as music-use examples on our website, LinkedIn or other official channels."}}]}]}</script><style>
-body.licensing-page{text-align:left}.licensing-page nav{width:100%;background:transparent;border:0;margin-bottom:0}.licensing-page .lic-nav{margin:0 auto}.licensing-page a{text-underline-offset:3px}.licensing-page p a,.licensing-page li a{text-decoration:underline}.lic-enforcement-policy{border-left:3px solid #e6c975;padding:12px 18px;background:#18252a}.lic-enforcement-policy strong{color:#f4f2e9}.lic-social-updates{padding-left:22px;color:#b9c8cc;line-height:1.9}.lic-social-updates li{margin-bottom:8px}.licensing-page .lic-page-nav{padding-bottom:28px}.licensing-page img{max-width:100%}.licensing-page .lic-card{min-width:0}.licensing-page .lic-button:hover{filter:brightness(1.08)}
-</style></head>
+body.licensing-page{text-align:left}.licensing-page .lic-page-nav{width:100%;background:transparent;border:0;margin-bottom:0}.licensing-page a{text-underline-offset:3px}.licensing-page p a,.licensing-page li a{text-decoration:underline}.lic-enforcement-policy{border-left:3px solid #e6c975;padding:12px 18px;background:#18252a}.lic-enforcement-policy strong{color:#f4f2e9}.lic-social-updates{padding-left:22px;color:#b9c8cc;line-height:1.9}.lic-social-updates li{margin-bottom:8px}.licensing-page .lic-page-nav{padding-bottom:28px}.licensing-page img{max-width:100%}.licensing-page .lic-card{min-width:0}.licensing-page .lic-button:hover{filter:brightness(1.08)}
+</style>
+<style>
+/* Nanashino-chan | Global navigation */
+.nn-header {
+  --nn-accent: #ffd266;
+  position: relative;
+  z-index: 70;
+  text-align: left;
+  background: #0b0d13;
+  color: #f5f6fa;
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "Hiragino Sans", "Yu Gothic", sans-serif;
+}
+
+.nn-header * { box-sizing: border-box; }
+
+.nn-header__bar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: min(calc(100% - 64px), 1120px);
+  min-height: 74px;
+  margin: 0 auto;
+}
+
+.nn-header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 44px;
+  color: inherit;
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -.65px;
+  white-space: nowrap;
+}
+
+.nn-header__brand svg { color: var(--nn-accent); }
+.nn-header__brand:hover { text-decoration: none; }
+
+.nn-header__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0 clamp(20px, 2.4vw, 36px);
+  width: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.nn-header__links a {
+  display: block;
+  min-height: 44px;
+  padding: 10px 0;
+  color: #d9dae3;
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nn-header__links a:is(:hover, :focus-visible, [aria-current="page"]) {
+  color: var(--nn-accent);
+  text-decoration: underline;
+  text-underline-offset: 9px;
+}
+
+.nn-header :is(a, button):focus-visible {
+  outline: 3px solid #6ae6de;
+  outline-offset: 3px;
+}
+
+.nn-header__toggle { display: none; }
+
+@media (max-width: 950px) {
+  .nn-header__bar { width: calc(100% - 40px); }
+  .nn-header__links { column-gap: 16px; }
+}
+
+@media (max-width: 810px) {
+  .nn-header__bar { min-height: 62px; flex-wrap: wrap; }
+  /* The links remain accessible if JavaScript is unavailable. */
+  .nn-header__links { justify-content: flex-start; }
+  .nn-header__toggle:not([hidden]) {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-end;
+    background: transparent;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    min-height: 44px;
+    -webkit-tap-highlight-color: rgba(255, 210, 102, .12);
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+  }
+
+  .nn-header__icon {
+    position: relative;
+    width: 18px;
+    height: 16px;
+  }
+
+  .nn-header__icon::before,
+  .nn-header__icon::after {
+    content: "";
+    position: absolute;
+    inset: 50% 0 auto;
+    height: 1.5px;
+    background: currentColor;
+  }
+
+  .nn-header__icon::before { transform: translateY(-4px); }
+  .nn-header__icon::after { transform: translateY(3px); }
+  .nn-header__toggle[aria-expanded="true"] { color: var(--nn-accent); }
+  .nn-header__toggle[aria-expanded="true"] .nn-header__icon::before { transform: rotate(45deg); }
+  .nn-header__toggle[aria-expanded="true"] .nn-header__icon::after { transform: rotate(-45deg); }
+
+  .nn-header__toggle:not([hidden]) + .nn-header__links { display: none; }
+  .nn-header__toggle[aria-expanded="true"] + .nn-header__links {
+    position: absolute;
+    top: calc(100% - 6px);
+    right: 0;
+    display: block;
+    width: min(210px, 100%);
+    max-height: calc(100vh - 132px);
+    max-height: calc(100dvh - 132px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 15px 24px 20px;
+    background: #181e2c;
+    border: 1px solid #c9d3f024;
+    border-radius: 12px;
+    box-shadow: 0 14px 30px #0008;
+  }
+}
+
+@media (max-width: 340px) {
+  .nn-header__bar { width: calc(100% - 28px); }
+  .nn-header__brand { font-size: 17px; gap: 8px; }
+}
+
+/* Keep all seven destinations in view on short landscape screens. */
+@media (min-width: 480px) and (max-width: 810px) and (max-height: 480px) {
+  .nn-header__toggle[aria-expanded="true"] + .nn-header__links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: min(340px, 100%);
+    padding-block: 5px;
+  }
+}
+</style>
+</head>
 
 <body class="licensing-page">
-<header><nav class="lic-nav" aria-label="Main navigation"><a class="lic-brand" href="https://nanashino-chan.github.io/site/">Nanashino-chan</a><a href="https://nanashino-chan.github.io/site/discover.html">Discover</a><a href="https://nanashino-chan.github.io/site/catalog/">B2B Catalog</a><a href="https://nanashino-chan.github.io/site/licensing.html" aria-current="page">Licensing</a><a href="https://nanashino-chan.github.io/site/contact.html">Contact</a></nav>
+<header class="nn-header">
+  <div class="nn-header__bar">
+    <a class="nn-header__brand" href="https://nanashino-chan.github.io/site/">
+      <svg width="32" height="30" viewBox="0 0 32 30" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true" focusable="false">
+        <path d="M2 13v4M7.5 7v16M13 3v24M18.5 10v10M24 6v18M29.5 12v6"/>
+      </svg>
+      Nanashino-chan
+    </a>
+    <button type="button" class="nn-header__toggle" aria-controls="nn-navigation" aria-expanded="false" hidden>
+      Menu <span class="nn-header__icon" aria-hidden="true"></span>
+    </button>
+    <nav class="nn-header__links" id="nn-navigation" aria-label="Main">
+      <a href="https://nanashino-chan.github.io/site/">Home</a>
+      <a href="https://nanashino-chan.github.io/site/discover.html">Discover</a>
+      <a href="https://nanashino-chan.github.io/site/music.html">Music</a>
+      <a href="https://nanashino-chan.github.io/site/works.html">Works</a>
+      <a href="https://nanashino-chan.github.io/site/about.html">About</a>
+      <a href="https://nanashino-chan.github.io/site/licensing.html" aria-current="page">Licensing</a>
+      <a href="https://nanashino-chan.github.io/site/contact.html">Contact</a>
+    </nav>
+  </div>
 </header>
+<script>
+// Nanashino-chan | Global navigation
+(() => {
+  const toggle = document.querySelector('.nn-header__toggle');
+  const links = document.getElementById('nn-navigation');
+  if (!toggle || !links) return;
+
+  const isOpen = () => toggle.getAttribute('aria-expanded') === 'true';
+  const close = () => toggle.setAttribute('aria-expanded', 'false');
+  const outside = event => {
+    if (isOpen() && !toggle.contains(event.target) && !links.contains(event.target)) close();
+  };
+
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(!isOpen()));
+  });
+  links.addEventListener('click', event => {
+    if (event.target.closest('a')) close();
+  });
+  document.addEventListener('click', outside);
+  document.addEventListener('focusin', outside);
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && isOpen()) {
+      close();
+      toggle.focus();
+    }
+  });
+  window.matchMedia('(max-width: 810px)').addEventListener('change', close);
+  window.addEventListener('pageshow', close);
+  toggle.hidden = false;
+})();
+</script>
 <main class="lic-wrap">
 <section class="lic-hero"><p class="lic-eyebrow">Original music from Tokyo · Direct licensing</p><h1>Lo-Fi music for your next project.<br><span style="color:#e6c975">No subscription required.</span></h1><p class="lic-lead">Find a sound you love. Choose a license that fits your video, brand or campaign. Pay for the agreed use, without a recurring library subscription.</p><p class="lic-jp" lang="ja">必要な楽曲を、必要な用途に。サブスク契約なしで購入できる、オリジナルLo-Fi音楽の利用ライセンス。</p><div class="lic-actions"><a class="lic-button lic-primary" href="#pricing">View License Plans</a><a class="lic-button" href="https://nanashino-chan.github.io/site/discover.html">Find Your Music</a></div><p class="lic-small">License scope and duration depend on the plan. A one-time payment does not mean unlimited or perpetual use.</p>
 </section>
