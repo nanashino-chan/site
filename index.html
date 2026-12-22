@@ -51,7 +51,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   base-uri 'self';
 ">
 
-
 <!-- クリックジャッキング対策（CSPで制御するため削除推奨） -->
 <!-- <meta http-equiv="X-Frame-Options" content="DENY"> -->
 
@@ -82,15 +81,8 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
 <!-- CSS -->
 <link rel="stylesheet" href="style.css">
 
-<!-- Fonts（高速化） -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload"
-      as="image"
-      href="hero-1440.webp"
-      imagesrcset="hero-720.webp 720w, hero-1440.webp 1440w"
-      imagesizes="(max-width: 768px) 100vw, 1200px">
-  
+<link rel="preload" as="image" type="image/webp" href="hero-home-sunset.webp?v=0d367677" fetchpriority="high">
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CLHM36E1P0"></script>
 <script>
@@ -276,12 +268,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
 }
 </style>
 
-</head>
-
-
-
-<body>
-
 <style>
 .home-mobile-sticky {
   display: none;
@@ -291,47 +277,226 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   max-width: 1180px;
   margin: 0 auto;
   padding: 28px 20px 90px;
+  box-sizing: border-box;
 }
 
-.home-hero-new {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(300px, 0.9fr);
-  gap: 34px;
+/* Homepage | Tokyo at sunset. Keep the sun and the keys outside the text area. */
+.home-intro {
+  position: relative;
+  isolation: isolate;
+  background: #080f22;
+  text-align: left;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "Hiragino Sans", "Yu Gothic", sans-serif;
+}
+.home-intro *, .home-paths *, .home-wrap a { box-sizing: border-box; }
+.home-intro__art, .home-intro::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+.home-intro__art { display: block; object-fit: cover; object-position: 71% top; }
+.home-intro::before {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(90deg, #060e22ad, #0a1024cb 30%, #101328be 40%, #180f2230 51%, transparent 58%),
+              linear-gradient(0deg, #080f2240, transparent 20%);
+}
+.home-intro__inner, .home-paths {
+  width: min(1120px, calc(100% - 64px));
+  margin-inline: auto;
+}
+.home-intro__inner {
+  display: flex;
   align-items: center;
-  margin-bottom: 28px;
+  width: min(clamp(1120px, 79vw, 1460px), calc(100% - 64px));
+  min-height: clamp(426px, 40vw, 700px);
+  padding: 42px 0;
 }
-
-.home-eyebrow {
-  display: inline-block;
-  margin-bottom: 16px;
-  padding: 8px 14px;
-  border: 1px solid rgba(255,204,0,0.35);
-  border-radius: 999px;
-  background: rgba(255,204,0,0.07);
-  color: #ffcc00;
-  font-size: 14px;
-  font-weight: 800;
+.home-intro__copy { width: 54%; text-shadow: 0 1px 8px #0c0b22a8; }
+.home-intro__tag {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  margin: 0 0 19px;
+  color: #ffdb8e;
+  font-size: clamp(11px, .9vw, 13px);
+  font-weight: 700;
+  letter-spacing: .16em;
+  line-height: 1.5;
+  text-transform: uppercase;
 }
-
-.home-hero-new h1 {
-  font-size: clamp(38px, 6vw, 70px);
-  line-height: 1.06;
-  letter-spacing: -0.04em;
-  margin: 0 0 20px;
+.home-intro__tag::before {
+  content: "";
+  width: 32px;
+  height: 2px;
+  background: currentColor;
 }
-
-.home-lead {
-  color: #ddd;
-  font-size: 20px;
-  line-height: 1.75;
-  margin: 0 0 14px;
-}
-
-.home-sub {
-  color: #aaa;
-  font-size: 15px;
-  line-height: 1.8;
+.home-intro h1 {
   margin: 0;
+  color: #fff;
+  letter-spacing: -.045em;
+  line-height: 1.08;
+  font-size: clamp(41px, 5.05vw, 78px);
+  text-shadow: 0 2px 15px #0b0b2166;
+  font-weight: 750;
+}
+.home-intro__signature {
+  margin: 6px 0 23px;
+  color: #ffdb98;
+  font: italic clamp(28px, 2.6vw, 42px)/1.15 Georgia, "Times New Roman", serif;
+}
+.home-intro__lead {
+  max-width: min(25em, 35vw);
+  margin: 0;
+  color: #f5f6fc;
+  font-size: clamp(17px, 1.35vw, 20px);
+  line-height: 1.55;
+  text-wrap: balance;
+}
+.home-intro__lead .genre-name { white-space: nowrap; }
+.home-intro__jp {
+  margin: 10px 0 0;
+  color: #d6daeb;
+  font-size: 14px;
+  line-height: 1.8;
+  text-wrap: balance;
+}
+.home-intro__actions {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.home-intro__actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 12px 22px;
+  border-radius: 9px;
+  text-shadow: none;
+  background: #ffd266;
+  color: #111626;
+  font-size: 16px;
+  line-height: 1.25;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .18s;
+}
+.home-intro__actions a:hover { background: #ffe29d; }
+.home-intro__actions .home-intro__license {
+  color: #fff;
+  border: 1px solid #ffffff8c;
+  background: #091227ab;
+}
+.home-intro__actions .home-intro__license:hover { background: #263450; }
+.home-intro a:focus-visible, .home-paths a:focus-visible {
+  outline: 3px solid #6ae6de;
+  outline-offset: 4px;
+}
+.home-portals {
+  background: #0e1421;
+  border-block: 1px solid #ffffff17;
+}
+.home-paths {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 30px 0;
+  text-align: left;
+}
+.home-paths a {
+  display: flex;
+  align-items: center;
+  gap: clamp(13px, 1.2vw, 21px);
+  color: #f7f7fc;
+  text-decoration: none;
+  padding: 9px clamp(18px, 2.6vw, 42px);
+}
+.home-paths a + a { border-left: 1px solid #ffffff25; }
+.home-paths a:first-child { padding-left: 0; }
+.home-paths a:last-child { padding-right: 0; }
+.home-paths svg { flex-shrink: 0; color: #ffd578; }
+.home-paths strong { display: block; font-size: 19px; letter-spacing: -.02em; line-height: 1.25; }
+.home-paths small { display: block; margin-top: 6px; color: #bcc4d6; font-size: 13px; line-height: 1.6; }
+.home-paths .path-arrow { margin-left: auto; color: #a6b2c9; }
+.home-paths a:is(:hover,:focus-visible) :is(strong,.path-arrow) { color: #ffd578; }
+.home-stats {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  margin: 12px auto 42px;
+  gap: 8px;
+}
+.home-stats strong, .home-stats span { display: block; }
+.home-stats strong { font-size: clamp(24px, 2.1vw, 32px); color: #ffda85; letter-spacing: -.03em; }
+.home-stats span { margin-top: 5px; font-size: 14px; line-height: 1.45; color: #c5c8d0; }
+@media (min-width: 1750px) {
+  .home-intro__art { object-fit: contain; object-position: right top; }
+  .home-intro::before { background: linear-gradient(90deg, #080f22 calc(100% - 1750px), #080f22cd calc(100% - 1200px), transparent calc(100% - 670px)); }
+}
+@media (min-width: 701px) and (max-width: 1199px) {
+  .home-intro__lead { max-width: 40vw; }
+  .home-intro::before { background: linear-gradient(90deg, #080e22df, #080e22c7 35%, #121027a1 42%, transparent 56%); }
+}
+@media (max-width: 1050px) {
+  .home-intro__inner, .home-paths { width: calc(100% - 48px); }
+  .home-intro__copy { width: 55%; }
+  .home-intro__actions a { padding: 12px 16px; font-size: 15px; min-height: 46px; }
+  .home-intro__jp { font-size: 13px; }
+  .home-paths strong { font-size: 17px; }
+  .home-paths a { gap: 11px; padding-inline: 15px; }
+  .home-paths small { font-size: 12px; }
+  .home-paths svg:first-child { width: 26px; }
+}
+@media (max-width: 900px) {
+  .home-intro__inner, .home-paths { width: calc(100% - 40px); }
+  .home-intro__inner { padding: 32px 0; min-height: 385px; }
+  .home-intro::before { background: linear-gradient(90deg, #070e22ee 0%, #080f23d9 34%, #0c112594 46%, transparent 60%); }
+  .home-intro__tag { margin-bottom: 16px; }
+  .home-intro__signature { margin-bottom: 16px; }
+  .home-intro__lead { max-width: 43vw; font-size: 16px; }
+  .home-intro__actions { gap: 8px; margin-top: 21px; }
+  .home-intro__actions a { padding: 12px 14px; gap: 7px; font-size: 14px; }
+  .home-paths .path-arrow { display: none; }
+}
+@media (max-width: 700px) {
+  /* Keep the artist, Tokyo Tower and the keyboard together above the title. */
+  .home-intro { --scene-height: min(65vw, 350px); }
+  .home-intro__art {
+    height: var(--scene-height);
+    object-position: 95% center;
+  }
+  .home-intro::before {
+    background: linear-gradient(180deg, transparent calc(var(--scene-height) * .71), #080f22d9 calc(var(--scene-height) * .93), #080f22 var(--scene-height));
+  }
+  .home-intro__inner { display: block; padding: calc(var(--scene-height) - 12px) 0 28px; min-height: 0; }
+  .home-intro__copy { width: 100%; }
+  .home-intro__tag { font-size: 10px; margin-bottom: 9px; gap: 10px; }
+  .home-intro__tag::before { width: 24px; }
+  .home-intro h1 { font-size: clamp(34px, 11.1vw, 61px); }
+  .home-intro__signature { font-size: clamp(25px, 6.7vw, 33px); }
+  .home-intro__lead { max-width: 29em; }
+  .home-intro__jp { margin-top: 8px; font-size: clamp(12px, 3.48vw, 14px); }
+  .home-intro__actions a { min-height: 46px; padding: 12px; }
+  .home-paths { grid-template-columns: 1fr; padding: 4px 0; }
+  .home-paths a { gap: 16px; padding: 18px 0; }
+  .home-paths a + a { border: 0; border-top: 1px solid #ffffff1e; }
+  .home-paths small { margin-top: 3px; }
+  .home-paths .path-arrow { display: block; }
+  .home-stats { margin: 4px 0 28px; }
+  .home-stats strong { font-size: clamp(19px, 5.6vw, 25px); }
+  .home-stats span { font-size: 12px; }
+}
+@media (max-width: 480px) {
+  .home-intro__actions a { flex: 1 0 auto; padding-inline: 7px; }
+}
+@media (max-width: 360px) {
+  .home-intro__inner, .home-paths { width: calc(100% - 30px); }
+  .home-intro__actions a { font-size: 13px; }
+  .home-intro__actions svg { display: none; }
 }
 
 .home-cta-row {
@@ -339,6 +504,7 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 26px;
+  justify-content: center;
 }
 
 .home-btn-main,
@@ -369,63 +535,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   border: 1px solid rgba(255,255,255,0.16);
 }
 
-.home-visual-card {
-  background:
-    radial-gradient(circle at top left, rgba(255,204,0,0.16), transparent 36%),
-    linear-gradient(180deg, #151515, #0b0b0b);
-  border: 1px solid rgba(255,204,0,0.22);
-  border-radius: 22px;
-  padding: 22px;
-  box-shadow: 0 18px 60px rgba(0,0,0,0.3);
-}
-
-.home-visual-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 16px;
-  border: 1px solid rgba(255,255,255,0.08);
-  margin-bottom: 16px;
-}
-
-.home-visual-card h2 {
-  margin: 0 0 10px;
-  font-size: 24px;
-}
-
-.home-visual-card p {
-  margin: 0;
-  color: #ccc;
-  line-height: 1.8;
-}
-
-.home-stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
-  margin: 26px 0 56px;
-}
-
-.home-stat {
-  background: #111;
-  border: 1px solid rgba(255,255,255,0.1);
-  border-radius: 16px;
-  padding: 18px;
-}
-
-.home-stat strong {
-  display: block;
-  color: #ffcc00;
-  font-size: 25px;
-  margin-bottom: 8px;
-}
-
-.home-stat span {
-  color: #ccc;
-  line-height: 1.6;
-  font-size: 14px;
-}
-
 .home-section-new {
   margin-bottom: 76px;
 }
@@ -442,7 +551,7 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   font-size: 18px;
   line-height: 1.85;
   max-width: 900px;
-  margin: 0;
+  margin: 0 auto;
 }
 
 .home-player-shell {
@@ -670,28 +779,16 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
 }
 
 @media (max-width: 980px) {
-  .home-hero-new,
   .home-grid-3,
   .home-grid-4 {
     grid-template-columns: 1fr;
   }
 
-  .home-stats {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 640px) {
   .home-wrap {
     padding: 22px 16px 104px;
-  }
-
-  .home-hero-new {
-    gap: 22px;
-  }
-
-  .home-lead {
-    font-size: 18px;
   }
 
   .home-btn-main,
@@ -701,7 +798,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
     text-align: center;
   }
 
-  .home-visual-card,
   .home-player-shell,
   .home-card-link,
   .home-card,
@@ -716,6 +812,7 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
     padding: 20px;
   }
 
+  .home-mobile-sticky[hidden] { display: none; }
   .home-mobile-sticky {
     position: fixed;
     z-index: 60;
@@ -725,7 +822,7 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
-    padding: 9px 12px;
+    padding: 9px 12px calc(9px + env(safe-area-inset-bottom, 0px));
     background: rgba(5,5,5,0.92);
     border-top: 1px solid rgba(255,255,255,0.12);
     backdrop-filter: blur(10px);
@@ -747,8 +844,8 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   }
 
   .home-mobile-sticky .listen {
-    background: #ffcc00;
-    color: #000;
+    background: #ffd266;
+    color: #111626;
   }
 
   .home-mobile-sticky .license {
@@ -759,6 +856,8 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
 }
 </style>
 
+</head>
+<body>
 <header class="nn-header">
   <div class="nn-header__bar">
     <a class="nn-header__brand" href="https://nanashino-chan.github.io/site/">
@@ -814,121 +913,69 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
 })();
 </script>
 
-<div class="home-mobile-sticky" aria-label="Quick mobile actions">
+<div class="home-mobile-sticky" hidden aria-label="Quick mobile actions">
   <a href="discover.html" class="listen">Discover Music</a>
   <a href="/site/catalog/" class="license">B2B Catalog</a>
 </div>
 
-<main class="home-wrap">
+<main>
+  <section class="home-intro" aria-labelledby="home-title">
+    <img class="home-intro__art" src="hero-home-sunset.webp?v=0d367677" width="2000" height="800"
+         alt="Nanashino-chan in blue headphones at her keyboard, with Tokyo Tower in the sunset behind her."
+         fetchpriority="high" loading="eager">
+    <div class="home-intro__inner">
+      <div class="home-intro__copy">
+        <p class="home-intro__tag">Original Lo-Fi Music from Tokyo</p>
+        <h1 id="home-title">Nanashino-chan</h1>
+        <p class="home-intro__signature">A Hidden Gem of Tokyo</p>
+        <p class="home-intro__lead">Explore 2,000+ original <span class="genre-name">Lo-Fi</span>, Chillhop and Jazzhop tracks for work, quiet nights and your next video.</p>
+        <p class="home-intro__jp" lang="ja">作業中や夜のひとときに。映像のBGMにも。</p>
+        <div class="home-intro__actions">
+          <a href="discover.html">Discover Music
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+          </a>
+          <a class="home-intro__license" href="licensing.html">Music Licensing</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="home-hero-new">
+  <section class="home-portals" aria-label="Listen and explore the catalog">
+    <div class="home-paths">
+      <a href="#player-section">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 20v-3a13 13 0 0 1 26 0v3"/><rect x="3" y="16" width="6.5" height="11" rx="2.5"/><rect x="22.5" y="16" width="6.5" height="11" rx="2.5"/>
+        </svg>
+        <span><strong>Mood Player</strong><small lang="ja">今の気分で聴く</small></span>
+        <svg class="path-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a href="/site/catalog/">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="6" height="22" rx="1.5"/><path d="M3 11h6M14 5v22"/><rect x="21" y="5" width="6" height="22" rx="1.5" transform="rotate(-14 24 16)"/>
+        </svg>
+        <span><strong>B2B Music Catalog</strong><small lang="ja">映像制作向けの楽曲を探す</small></span>
+        <svg class="path-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+      <a href="https://music.apple.com/us/artist/nanashino-chan/1795947895" target="_blank" rel="noopener noreferrer">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 24V8l16-4v16M11 13l16-4"/><ellipse cx="7" cy="24.5" rx="4" ry="3.3"/><ellipse cx="23" cy="20.5" rx="4" ry="3.3"/>
+        </svg>
+        <span><strong>Apple Music</strong><small lang="ja">アルバムを聴く</small></span>
+        <svg class="path-arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </a>
+    </div>
+  </section>
 
-  <div>
-
-
-<p class="home-eyebrow">
-  Independent Music from Tokyo｜Lo-Fi｜Chillhop｜Jazzhop
-</p>
-
-<h1>Find Your Next Favorite Sound</h1>
-
-<p class="home-lead">
-  Original instrumental Lo-Fi, Chillhop and Jazzhop by Nanashino-chan. Find a soundtrack for focused work, slow evenings and your next creative idea.
-</p>
-
-<p class="home-sub">
-  Explore album covers, follow your mood and discover a track you want to hear again. Creating a video? The B2B catalog brings recording details together for your project.
-  <span lang="ja">ジャケットや気分から、お気に入りの一曲へ。制作向けの楽曲情報はB2Bカタログで確認できます。</span>
-</p>
-
-<div class="home-cta-row">
-  <a href="discover.html" class="home-btn-main">Discover Music</a>
-  <a href="/site/catalog/" class="home-btn-sub">Browse B2B Catalog</a>
-  <a href="licensing.html" class="home-btn-dark">License Music</a>
-</div>
-
-
-  </div>
-
-  <aside class="home-visual-card">
-
-
-<a href="discover.html" aria-label="Discover music by Nanashino-chan">
-  <img
-    src="hero-720.webp"
-    srcset="hero-720.webp 720w, hero-1440.webp 1440w"
-    sizes="(max-width: 768px) 100vw, 430px"
-    width="720"
-    height="405"
-    alt="Nanashino-chan original lo-fi music for focus, study, relaxation, and Tokyo night listening"
-    loading="eager"
-    decoding="async"
-    fetchpriority="high">
-</a>
-
-<h2>A cover catches your eye. A track sets the mood.</h2>
-
-<p>
-  Open Discover to browse jackets, search for an album or track, and explore music by mood. Prefer a quick listening session? Try the mood player below.
-</p>
-
-<div class="home-cta-row">
-  <a href="discover.html" class="home-btn-main">Explore Discover</a>
-  <a href="#player-section" class="home-btn-sub">▶ Try the Mood Player</a>
-</div>
-
-
-  </aside>
-
-</section>
-
-<section class="home-section-new" aria-labelledby="explore-heading">
-  <h2 id="explore-heading">Listen, Explore, Create</h2>
-  <p class="home-section-lead">Choose the starting point that fits what you want to do.</p>
-  <div class="home-grid-3">
-    <a href="discover.html" class="home-card-link">
-      <p class="home-kicker">For listeners</p>
-      <strong>Discover Your Next Favorite</strong>
-      <span>Browse album jackets, search tracks and follow a mood. Find music for your day, then continue on your preferred streaming service.</span>
-      <p lang="ja">聴きたい音楽を、ジャケットや気分から探す。</p>
-    </a>
-    <a href="/site/catalog/" class="home-card-link">
-      <p class="home-kicker">For creators &amp; production teams</p>
-      <strong>Explore the B2B Music Catalog</strong>
-      <span>Preview recordings and check track titles, ISRCs, UPCs and release dates. Download CSV track lists to help organize your selection.</span>
-      <p lang="ja">映像制作・選曲に必要な楽曲情報を確認する。</p>
-    </a>
-    <a href="licensing.html" class="home-card-link">
-      <p class="home-kicker">For your next project</p>
-      <strong>Find the Right License</strong>
-      <span>Explore licensing for videos, brand content and advertising. Share your chosen track and project details to discuss the appropriate scope.</span>
-      <p lang="ja">動画・広告などの利用条件を確認・相談する。</p>
-    </a>
-  </div>
-</section>
-
-<section class="home-stats" aria-label="Nanashino-chan trust signals">
-
-  <div class="home-stat">
-    <strong>2,000+</strong>
-    <span>Original Lo-Fi Tracks across focus, study, sleep, relax, Tokyo night, café, jazzhop, ambient, and creative work moods.</span>
-  </div>
-
-  <div class="home-stat">
-    <strong>5,000+</strong>
-    <span>Shazams from listeners discovering Nanashino-chan music in real listening contexts.</span>
-  </div>
-
-  <div class="home-stat">
-    <strong>Direct</strong>
-    <span>Licensing options for creators, business videos, client work, paid ads, and brand campaigns.</span>
-  </div>
-
+<div class="home-wrap">
+<section class="home-stats" aria-label="Nanashino-chan at a glance">
+  <div><strong>2,000+</strong><span>Original tracks</span></div>
+  <div><strong>6,500+</strong><span>Shazams</span></div>
+  <div><strong>Direct</strong><span>Music licensing</span></div>
 </section>
 
 <section id="player-section" class="home-section-new home-player-shell">
 
-  <h2 id="generator">🎧 Start Listening Now</h2>
+  <h2 id="generator">Mood Player</h2>
 
   <p class="home-section-lead" style="margin-left:auto;margin-right:auto;">
     Choose a mood and start a lo-fi session. Use this player for a quick first listen before exploring the full catalog.
@@ -939,7 +986,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   </p>
 
   <section class="player-section">
-
 
 <div class="player-wrapper">
   <div id="main-player"></div>
@@ -958,7 +1004,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
 
 <button class="btn next-btn" onclick="nextTrack()">Next Track ▶</button>
 
-
   </section>
 
 </section>
@@ -972,7 +1017,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   </p>
 
   <div class="home-grid-3">
-
 
 <a href="study.html" class="home-card-link">
   <p class="home-kicker">Study</p>
@@ -1040,7 +1084,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   </div>
 </a>
 
-
   </div>
 
 </section>
@@ -1054,7 +1097,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   </p>
 
   <div class="home-grid-3">
-
 
 <div class="home-card">
   <p class="home-kicker">Listening</p>
@@ -1080,7 +1122,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   </p>
 </div>
 
-
   </div>
 
   <div class="home-cta-row">
@@ -1099,7 +1140,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   </p>
 
   <div class="home-grid-4">
-
 
 <div class="home-track-card">
   <p class="home-kicker">Warm first listen</p>
@@ -1153,7 +1193,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   <div class="home-cta-row"><a href="/site/catalog/lo-fi-synth-grooves-from-the-night.html" class="home-btn-sub" aria-label="View album containing Vaporwave Streets">View Album</a></div>
 </div>
 
-
   </div>
 
   <div class="home-cta-row">
@@ -1174,7 +1213,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   </p>
 
   <div class="home-grid-3">
-
 
 <div class="home-feature-card">
   <img src="bazaar-cartier.webp" alt="Harper's BAZAAR HK and Cartier-related visual example using Nanashino-chan lo-fi music" loading="lazy" width="800" height="450">
@@ -1206,7 +1244,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   <a href="https://www.instagram.com/reel/DLzP-HehrGO/" target="_blank" rel="noopener noreferrer">View example →</a>
 </div>
 
-
   </div>
 
 <p class="home-section-lead">These are public social use references. They do not imply endorsement, partnership or a direct client relationship.</p>
@@ -1224,8 +1261,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
     <a href="contact.html" class="home-btn-dark">Request a Project Quote</a>
   </div>
 </section>
-
-
 
 <section class="home-section-new home-platform-box">
 
@@ -1273,7 +1308,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
 
   <div class="home-grid-3">
 
-
 <div class="home-feature-card">
   <img src="https://img.youtube.com/vi/m5dlLsMUi54/hqdefault.jpg" loading="lazy" alt="Smooth Lo-Fi for Focus and Relaxation by Nanashino-chan">
   <h3>Smooth Lo-Fi for Focus & Relaxation</h3>
@@ -1295,7 +1329,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   <a href="https://youtu.be/9tlQIgznCw0" target="_blank" rel="noopener noreferrer">Watch →</a>
 </div>
 
-
   </div>
 
 </section>
@@ -1309,7 +1342,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   </p>
 
   <div class="home-grid-3">
-
 
 <a href="about.html" class="home-card-link">
   <p class="home-kicker">Artist / Project</p>
@@ -1347,12 +1379,9 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   <span>Understand music licensing for paid ads, boosted posts, sponsored content, and campaign videos.</span>
 </a>
 
-
   </div>
 
 </section>
-
-
 
 <section class="home-section-new">
   <h2>Quick Questions</h2>
@@ -1378,7 +1407,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
 
   <div class="home-social-icons">
 
-
 <a href="https://www.youtube.com/@Nanashino-chan" target="_blank" rel="noopener noreferrer" aria-label="YouTube channel">
   <img src="youtube.png" alt="YouTube channel Nanashino-chan">
 </a>
@@ -1403,7 +1431,6 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   <img src="youtube-music.png" alt="YouTube Music artist page">
 </a>
 
-
   </div>
 
 </section>
@@ -1425,12 +1452,24 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
 
 </section>
 
+</div>
 </main>
+<script>
+// Keep the mobile shortcut bar out of the way while the main actions are visible.
+(() => {
+  const bar = document.querySelector('.home-mobile-sticky');
+  const intro = document.querySelector('.home-intro');
+  if (!bar || !intro) return;
+  if (!('IntersectionObserver' in window)) { bar.hidden = false; return; }
+  new IntersectionObserver(([entry]) => {
+    bar.hidden = entry.boundingClientRect.bottom > 0;
+  }).observe(intro);
+})();
+</script>
 
 <footer class="site-footer">
 
   <div class="footer-container">
-
 
 <div class="footer-brand">
   <h2>Nanashino-chan</h2>
@@ -1471,12 +1510,10 @@ Nanashino-chan | Original Lo-Fi Music &amp; Licensing
   <a href="https://dalocalizationjp-glitch.github.io/home/" target="_blank" rel="noopener noreferrer">Daisuke A.</a>
 </p>
 
-
   </div>
 
 </footer>
 
 </body>
-
 
 </html>
