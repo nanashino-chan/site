@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 
 <html lang="en">
@@ -10,7 +9,7 @@
 
 <title>Music Licensing Contact &amp; Sync Requests | Nanashino-chan</title>
 
-<meta name="description" content="Contact Nanashino-chan for commercial lo-fi music licensing, sync licenses, paid ads, brand campaigns, client work, AI videos, and custom music use.">
+<meta name="description" content="Contact Nanashino-chan directly for Lo-Fi music licensing, sync requests and quotes for videos, ads and brand campaigns. Inquiries welcome in English or Japanese.">
 
 <meta name="robots" content="index, follow">
 
@@ -61,7 +60,7 @@ form-action 'self';
 <link rel="icon" type="image/png" sizes="512x512" href="/site/favicon-512.png">
 
 <meta property="og:title" content="Music Licensing Contact &amp; Sync Requests | Nanashino-chan">
-<meta property="og:description" content="Request commercial lo-fi music licensing, sync licenses, paid-ad permission, campaign use, client-work licensing, or custom terms from Nanashino-chan.">
+<meta property="og:description" content="Contact Nanashino-chan directly for Lo-Fi music licensing, sync requests and quotes for videos, ads and brand campaigns. Inquiries welcome in English or Japanese.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nanashino-chan.github.io/site/contact.html">
 <meta property="og:image" content="https://nanashino-chan.github.io/site/images/infographics/music-licensing-process.webp">
@@ -69,527 +68,230 @@ form-action 'self';
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Music Licensing Contact &amp; Sync Requests | Nanashino-chan">
-<meta name="twitter:description" content="Request commercial lo-fi music licensing, sync licenses, paid-ad permission, campaign use, client-work licensing, or custom terms.">
+<meta name="twitter:description" content="Contact Nanashino-chan directly for Lo-Fi music licensing, sync requests and quotes for videos, ads and brand campaigns. Inquiries welcome in English or Japanese.">
 <meta name="twitter:image" content="https://nanashino-chan.github.io/site/images/infographics/music-licensing-process.webp">
 <meta name="twitter:image:alt" content="Music licensing process infographic for Nanashino-chan commercial music use and sync license requests">
 
+<link rel="preload" href="/site/hero-contact-studio.webp" as="image" fetchpriority="high">
 <link rel="stylesheet" href="/site/style.css">
-
 <style>
-.contact-page {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 42px 24px 90px;
+/* Contact | Morning studio */
+:root {
+  --ct-gold: #ffda89;
+  --ct-muted: #bfc9dc;
+  --ct-rule: #ffffff21;
+  --ct-panel: #111b2c;
 }
-
-.contact-breadcrumb {
-  max-width: 1180px;
-  margin: 22px auto 18px;
-  padding: 0 24px;
-  color: #aaa;
-  font-size: 14px;
+body { margin:0; background:#0a101b; color:#f5f7fb; }
+.ct, .ct-quick { text-align:left; font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Hiragino Sans","Yu Gothic",sans-serif; }
+.ct *, .ct-quick, .ct-quick * { box-sizing:border-box; min-width:0; }
+.ct [hidden], .ct-quick[hidden] { display:none !important; }
+.ct :is(p,h1,h2,h3,ol) { margin:0; }
+.ct p { color:var(--ct-muted); }
+.ct a { color:var(--ct-gold); text-underline-offset:4px; }
+.ct svg, .ct-quick svg { flex:none; }
+.ct button { cursor:pointer; font:inherit; padding:0; color:inherit; background:none; border:none; }
+.ct :is(a,button,summary):focus-visible, .ct-quick a:focus-visible { outline:3px solid #83eadf; outline-offset:4px; }
+.ct-wrap { width:min(1120px,calc(100% - 64px)); margin-inline:auto; }
+.ct h2 { font-size:clamp(30px,3.1vw,42px); line-height:1.15; letter-spacing:-.035em; text-wrap:balance; }
+.ct h3 { font-size:19px; line-height:1.35; letter-spacing:-.015em; color:#fff; }
+.ct .ct-kicker { display:flex; align-items:center; gap:12px; color:var(--ct-gold); font-size:12px; font-weight:700; letter-spacing:.15em; line-height:1.45; text-transform:uppercase; margin-bottom:15px; }
+.ct-kicker::before { content:""; width:30px; height:2px; background:currentColor; }
+.ct .ct-ja { margin-top:12px; font-size:14px; line-height:1.8; text-wrap:pretty; }
+.ct .ct-note { font-size:14px; margin-top:14px; line-height:1.65; }
+.ct-actions { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-top:23px; }
+.ct .ct-btn, .ct-quick .ct-btn {
+  display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:12px 21px; gap:10px;
+  background:#0e172bd6; color:#fff; text-shadow:none; font-size:16px; font-weight:700; line-height:1.3;
+  border:1px solid #ffffff88; border-radius:9px; text-decoration:none;
 }
+.ct .ct-btn:hover, .ct-quick .ct-btn:hover { background:#263551; }
+.ct .ct-gold, .ct-quick .ct-gold { background:#ffd266; color:#101625; border-color:transparent; }
+.ct .ct-gold:hover, .ct-quick .ct-gold:hover { background:#ffe29b; }
 
-.contact-breadcrumb a {
-  color: #ffcc00;
-  text-decoration: none;
-  font-weight: 800;
+/* Full-width illustration. Keep the laptop and the artist on the right. */
+.ct-hero { position:relative; isolation:isolate; background:#0c1326; }
+.ct-hero-art, .ct-hero::before { position:absolute; top:0; right:0; width:100%; height:100%; }
+.ct-hero-art { object-fit:cover; object-position:83% 10%; z-index:-2; display:block; }
+.ct-hero::before { content:""; z-index:-1; background:linear-gradient(90deg,#0b112551 0%,#0b1226c7 32%,#0c1326a0 41%,#10172c47 50%,transparent 61%); }
+.ct-hero-inner {
+  display:flex; align-items:center; width:min(clamp(1120px,79vw,1460px),calc(100% - 64px));
+  min-height:clamp(430px,37vw,580px); padding:40px 0 32px; margin:auto;
 }
+.ct-hero-copy { width:52%; text-shadow:0 1px 9px #0c1129aa; }
+.ct-hero h1 { color:#fff; font-size:clamp(46px,5vw,76px); font-weight:750; line-height:1.08; letter-spacing:-.045em; }
+.ct-hero h1 span { display:block; color:#ffdc98; font:italic clamp(28px,2.6vw,40px)/1.18 Georgia,"Times New Roman",serif; letter-spacing:-.02em; margin:5px 0 18px; }
+.ct-hero .ct-lead { font-size:clamp(17px,1.32vw,20px); line-height:1.55; color:#f2f4fb; max-width:min(25em,37vw); text-wrap:balance; }
+.ct-hero .ct-ja { color:#dce2f0; margin-top:8px; }
+.ct-address { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:10px; }
+.ct-address a { font-weight:500; color:#f4f6ff; font-size:15px; overflow-wrap:anywhere; }
+.ct-address .ct-copy { display:inline-flex; align-items:center; gap:6px; color:var(--ct-gold); padding:0 7px; min-height:44px; font-weight:600; font-size:14px; }
+.ct-copy:hover span { text-decoration:underline; }
+.ct-shortcuts { background:#0f1727; border-block:1px solid var(--ct-rule); }
+.ct-shortcuts .ct-wrap { display:grid; grid-template-columns:repeat(3,1fr); padding-block:20px; }
+.ct-shortcuts a { display:flex; align-items:center; justify-content:center; gap:13px; color:#fff; font-size:17px; font-weight:650; min-height:46px; }
+.ct-shortcuts a + a { border-left:1px solid var(--ct-rule); }
+.ct-shortcuts svg:first-child { color:var(--ct-gold); }
+.ct-shortcuts svg:last-child { color:#aeb8d0; margin-left:8px; }
+.ct-shortcuts a:hover, .ct-shortcuts a:hover svg { color:var(--ct-gold); text-decoration:none; }
 
-.contact-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
-  gap: 36px;
-  align-items: center;
-  margin-bottom: 70px;
+/* Request checklist and mail drafts */
+.ct-section { padding:clamp(50px,5.3vw,80px) 0; scroll-margin-top:6px; }
+.ct-section + .ct-section { border-top:1px solid var(--ct-rule); }
+.ct-inquiry, .ct-faq { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); gap:7%; align-items:start; }
+.ct .ct-intro { color:#d3daea; font-size:17px; max-width:850px; margin-top:15px; }
+.ct .ct-steps { padding:0; margin:26px 0 20px; counter-reset:step; list-style:none; }
+.ct-steps li { position:relative; counter-increment:step; padding-left:50px; }
+.ct-steps li::before { content:counter(step,decimal-leading-zero); position:absolute; left:0; top:1px; font:italic 23px/1 Georgia,serif; color:var(--ct-gold); }
+.ct-steps li + li { margin-top:19px; }
+.ct-steps p { margin-top:4px; font-size:15px; }
+.ct-template { padding:clamp(22px,2.3vw,34px); background:linear-gradient(140deg,#18253b,#101929); border:1px solid #ffffff24; border-radius:17px; }
+.ct-template-head, .ct-line { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+.ct-template-head h3 { font-size:21px; letter-spacing:-.025em; }
+.ct-language { display:flex; gap:2px; padding:3px; border:1px solid var(--ct-rule); background:#0a1220; border-radius:10px; }
+.ct-language button { min-height:36px; min-width:72px; border-radius:7px; color:var(--ct-muted); font-size:14px; font-weight:600; }
+.ct-language button[aria-pressed="true"] { background:#31425f; color:#fff; }
+.ct-language button:hover { color:var(--ct-gold); }
+.ct-draft { margin-top:18px; }
+.ct .ct-subject { padding:12px 0; border-block:1px solid var(--ct-rule); font-size:14px; overflow-wrap:anywhere; }
+.ct-subject strong { color:var(--ct-gold); margin-right:7px; }
+.ct-body { font-size:15px; line-height:1.58; margin-top:14px; white-space:pre-wrap; overflow-wrap:anywhere; color:#e5ebf5; user-select:text; }
+.ct-template .ct-actions { margin-top:20px; gap:10px; }
+.ct-template .ct-btn { min-height:45px; padding:11px 15px; font-size:15px; }
+.ct-template .ct-note { font-size:13px; margin-top:12px; }
+#copy-status:not(:empty) { position:fixed; z-index:85; bottom:26px; left:50%; transform:translateX(-50%); border:1px solid #ffffff3d; border-radius:12px; padding:12px 20px; background:#22314b; color:#fff; font-weight:600; font-size:14px; box-shadow:0 5px 24px #0007; text-align:center; width:max-content; max-width:calc(100% - 30px); }
+
+/* License options, FAQ and resources */
+.ct-more { display:inline-flex; align-items:center; gap:8px; font-size:15px; font-weight:650; min-height:44px; }
+.ct-plans { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:26px 0 16px; }
+.ct-plans article { padding:24px 26px 14px; border:1px solid var(--ct-rule); background:var(--ct-panel); border-radius:14px; display:grid; grid-template-columns:1fr auto; align-items:baseline; column-gap:12px; }
+.ct-plans strong { color:var(--ct-gold); font-size:19px; }
+.ct-plans p, .ct-plans a { grid-column:1/-1; font-size:15px; }
+.ct-plans p { margin:10px 0; }
+.ct-plans a { align-self:end; justify-self:start; }
+.ct details { border-bottom:1px solid var(--ct-rule); }
+.ct summary { list-style:none; display:flex; align-items:center; justify-content:space-between; gap:18px; padding:18px 0; font-weight:650; line-height:1.45; cursor:pointer; }
+.ct summary::-webkit-details-marker { display:none; }
+.ct summary::after { content:"+"; color:var(--ct-gold); font-size:22px; line-height:1; flex:none; }
+.ct details[open] summary::after { content:"−"; }
+.ct summary:hover { color:var(--ct-gold); }
+.ct details p { padding-bottom:20px; font-size:15px; max-width:870px; }
+.ct-faq { grid-template-columns: .78fr 1.22fr; }
+.ct-faq .ct-more { margin-top:14px; }
+.ct-answers details:first-child { border-top:1px solid var(--ct-rule); }
+.ct-groups { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5%; margin-top:30px; }
+.ct-groups h3 { font-size:18px; padding-bottom:12px; border-bottom:1px solid var(--ct-rule); margin-bottom:5px; }
+.ct-groups a { display:flex; justify-content:space-between; align-items:center; min-height:44px; font-size:15px; gap:8px; color:#cbd4e4; }
+.ct-groups a svg { color:var(--ct-gold); }
+.ct-end { text-align:center; border-radius:18px; background:linear-gradient(117deg,#18263e,#111a2c 55%,#252331); border:1px solid var(--ct-rule); padding:clamp(26px,4vw,54px) 18px; }
+.ct-end .ct-kicker, .ct-end .ct-actions { justify-content:center; }
+.ct-end .ct-kicker::before { display:none; }
+.ct-end h2 + p { margin-top:16px; }
+.ct-end .ct-email-link { display:inline-block; margin-top:16px; color:#e1e7f1; overflow-wrap:anywhere; max-width:100%; }
+.ct-facts { display:flex; align-items:center; justify-content:center; gap:6px 30px; padding:20px 0; flex-wrap:wrap; }
+.ct-facts a { display:inline-flex; align-items:center; gap:10px; color:#c6cfe1; font-size:15px; min-height:40px; }
+.ct-facts svg { color:var(--ct-gold); }
+.ct-fine { border-top:1px solid var(--ct-rule); font-size:13px; padding:24px 0 35px; }
+.ct-fine p { color:#a5afc2; }
+.ct-fine p + p { margin-top:10px; line-height:1.8; }
+.ct-quick { display:none; }
+.site-footer { margin:0; color:#bdc9db; background:#080e18; border-top:1px solid var(--ct-rule); padding:26px 20px; line-height:1.8; }
+.site-footer a { display:inline-block; color:#d6ddec; padding-block:5px; }
+.site-footer .footer-note a { color:var(--ct-gold); }
+
+@media(min-width:1568px) {
+  .ct-hero-art { object-fit:contain; object-position:right center; }
+  .ct-hero::before { background:linear-gradient(90deg,#0c1326 calc(100% - 1450px),#0c1326bf calc(100% - 1050px),transparent calc(100% - 690px)); }
 }
-
-.contact-eyebrow {
-  display: inline-block;
-  margin-bottom: 18px;
-  padding: 8px 14px;
-  border: 1px solid rgba(255,204,0,0.36);
-  border-radius: 999px;
-  background: rgba(255,204,0,0.07);
-  color: #ffcc00;
-  font-size: 14px;
-  font-weight: 900;
+@media(min-width:2050px) {
+  .ct-hero-art { right:calc((100vw - 2050px)/2); width:1450px; mask-image:linear-gradient(90deg,transparent,#000 17%,#000 88%,transparent); }
+  .ct-hero::before { background:none; }
 }
-
-.contact-hero h1 {
-  font-size: clamp(38px, 6vw, 66px);
-  line-height: 1.06;
-  letter-spacing: -0.045em;
-  margin: 0 0 22px;
+@media(max-width:1050px) {
+  .ct-hero-inner, .ct-wrap { width:calc(100% - 44px); }
+  .ct-hero-inner { padding:30px 0 22px; min-height:406px; }
+  .ct-hero-copy { width:54%; }
+  .ct-hero .ct-lead { max-width:43vw; }
+  .ct-hero .ct-ja { font-size:13px; text-wrap:balance; }
+  .ct-hero::before { background:linear-gradient(90deg,#0b1226ed,#0b1226ce 35%,#0c122798 46%,transparent 68%); }
+  .ct-inquiry, .ct-faq { gap:4%; }
+  .ct .ct-btn { padding-inline:15px; font-size:15px; }
+  .ct-shortcuts a { font-size:16px; gap:10px; }
+  .ct-plans article { padding:20px 20px 12px; }
 }
-
-.contact-lead {
-  color: #ddd;
-  font-size: 20px;
-  line-height: 1.78;
-  margin: 0 0 16px;
+@media(max-width:860px) {
+  .ct-inquiry, .ct-faq { grid-template-columns:1fr; gap:28px; }
+  .ct-plans article { grid-template-columns:1fr; gap:5px; }
+  .ct .ct-steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .ct-steps li { padding:34px 0 0; }
+  .ct-steps li + li { margin-top:0; }
+  .ct-groups { column-gap:24px; }
+  .ct-hero .ct-lead { font-size:16px; }
+  .ct-hero .ct-btn { padding-inline:13px; gap:7px; min-height:46px; }
+  .ct-shortcuts a { font-size:15px; gap:9px; }
+  .ct-shortcuts svg:last-child { margin-left:0; }
 }
-
-.contact-sub {
-  color: #aaa;
-  font-size: 15px;
-  line-height: 1.85;
-  margin: 0;
+@media(max-width:700px) {
+  .ct-wrap, .ct-hero-inner { width:calc(100% - 40px); }
+  .ct-hero { --picture:min(57vw,310px); }
+  .ct-hero-art { height:var(--picture); object-position:100% top; }
+  .ct-hero::before { background:linear-gradient(180deg,transparent calc(var(--picture)*.62),#0c1326ce calc(var(--picture)*.94),#0c1326 var(--picture)); }
+  .ct-hero-inner { padding:calc(var(--picture) - 10px) 0 13px; min-height:0; display:block; }
+  .ct-hero-copy { width:100%; }
+  .ct .ct-kicker { font-size:10.5px; margin-bottom:10px; gap:10px; }
+  .ct-kicker::before { width:24px; }
+  .ct-hero h1 { font-size:clamp(38px,10.6vw,52px); }
+  .ct-hero h1 span { font-size:clamp(25px,6.55vw,32px); margin-bottom:12px; }
+  .ct-hero .ct-lead { max-width:29em; }
+  .ct-hero .ct-ja { font-size:clamp(12px,3.35vw,14px); text-wrap:pretty; }
+  .ct-actions { gap:9px; margin-top:17px; }
+  .ct-hero .ct-btn { flex:1 0 auto; padding:10px; }
+  .ct-address { margin-top:6px; gap:6px; }
+  .ct-address a { font-size:14px; }
+  .ct-address .ct-copy { font-size:13px; }
+  .ct-shortcuts .ct-wrap { padding:9px 0; }
+  .ct-shortcuts a { flex-direction:column; gap:5px; text-align:center; font-size:13px; padding:7px 3px; }
+  .ct-shortcuts svg:last-child { display:none; }
+  .ct .ct-steps { display:block; }
+  .ct-steps li { padding:0 0 0 38px; }
+  .ct-steps li + li { margin-top:18px; }
+  .ct-steps li::before { font-size:21px; }
+  .ct-template { padding:18px; }
+  .ct-template-head h3 { font-size:18px; }
+  .ct-language button { min-width:61px; font-size:13px; }
+  .ct-body { font-size:14px; }
+  .ct-subject strong { display:block; }
+  .ct-template .ct-btn { font-size:14px; padding-inline:10px; gap:6px; flex:1 0 auto; }
+  .ct-template .ct-note { font-size:13px; }
+  .ct-line { gap:3px; }
+  .ct-intro { font-size:16px; }
+  .ct-section { padding:42px 0; }
+  .ct-groups { grid-template-columns:1fr; gap:26px; }
+  .ct-quick:not([hidden]) { display:grid; grid-template-columns:1fr 1fr; position:fixed; bottom:0; left:0; right:0; gap:9px; padding:9px 12px calc(9px + env(safe-area-inset-bottom)); border-top:1px solid var(--ct-rule); background:#0b1220f7; z-index:60; }
+  .ct-quick .ct-btn { min-height:44px; font-size:14px; padding:9px 5px; }
+  #copy-status:not(:empty) { bottom:calc(78px + env(safe-area-inset-bottom)); }
+  .site-footer { padding-bottom:calc(90px + env(safe-area-inset-bottom)); }
+  html { scroll-padding-bottom:calc(75px + env(safe-area-inset-bottom)); }
 }
-
-.contact-cta-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 28px;
+@media(max-width:600px) {
+  .ct-plans { grid-template-columns:1fr; gap:12px; }
+  .ct-end .ct-btn { width:100%; }
+  .ct-end .ct-email-link { font-size:14px; }
 }
-
-.contact-btn-main,
-.contact-btn-sub,
-.contact-btn-dark {
-  display: inline-block;
-  border-radius: 12px;
-  padding: 15px 22px;
-  font-weight: 900;
-  text-decoration: none;
-  line-height: 1.2;
+@media(max-width:420px) {
+  .ct-template-head h3 { width:100%; }
+  .ct-language { width:100%; }
+  .ct-language button { flex:1; font-size:14px; min-height:39px; }
 }
-
-.contact-btn-main {
-  background: #ffcc00;
-  color: #000 !important;
-  border: 1px solid #ffcc00;
-  box-shadow: 0 10px 28px rgba(255,204,0,0.16);
-}
-
-.contact-btn-sub {
-  color: #ffcc00 !important;
-  border: 1px solid #ffcc00;
-  background: rgba(255,204,0,0.04);
-}
-
-.contact-btn-dark {
-  background: #111;
-  color: #fff !important;
-  border: 1px solid rgba(255,255,255,0.16);
-}
-
-.contact-card,
-.contact-hero-card,
-.contact-note-box,
-.contact-warning-box,
-.contact-license-card,
-.contact-related-card,
-.contact-method-card,
-.contact-process-card,
-.contact-faq-box,
-.contact-form-box,
-.contact-final {
-  background: #111;
-  border: 1px solid rgba(255,255,255,0.09);
-  border-radius: 18px;
-  padding: 24px;
-}
-
-.contact-hero-card {
-  background:
-    radial-gradient(circle at top left, rgba(255,204,0,0.16), transparent 36%),
-    linear-gradient(180deg, #151515, #0b0b0b);
-  border: 1px solid rgba(255,204,0,0.22);
-  border-radius: 22px;
-  box-shadow: 0 18px 60px rgba(0,0,0,0.3);
-}
-
-.contact-hero-card h2,
-.contact-card h3,
-.contact-note-box h3,
-.contact-warning-box h3,
-.contact-license-card h3,
-.contact-method-card h3,
-.contact-process-card h3,
-.contact-faq-box h3,
-.contact-form-box h3 {
-  margin-top: 0;
-}
-
-.contact-hero-card p,
-.contact-card p,
-.contact-note-box p,
-.contact-warning-box p,
-.contact-license-card p,
-.contact-method-card p,
-.contact-process-card p,
-.contact-faq-box p,
-.contact-form-box p,
-.contact-related-card span,
-.contact-list,
-.contact-list li {
-  color: #ccc;
-  line-height: 1.82;
-}
-
-.contact-list {
-  list-style: none;
-  padding: 0;
-  margin: 18px 0 0;
-}
-
-.contact-list li {
-  padding: 8px 0;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
-}
-
-.contact-list li:last-child {
-  border-bottom: 0;
-}
-
-.contact-section {
-  margin-bottom: 84px;
-}
-
-.contact-section h2 {
-  font-size: clamp(30px, 4vw, 44px);
-  line-height: 1.18;
-  letter-spacing: -0.02em;
-  margin: 0 0 18px;
-}
-
-.contact-section-lead {
-  color: #ccc;
-  font-size: 18px;
-  line-height: 1.85;
-  max-width: 900px;
-  margin: 0;
-}
-
-.contact-grid-2,
-.contact-grid-3,
-.contact-grid-4 {
-  display: grid;
-  gap: 18px;
-  margin-top: 28px;
-}
-
-.contact-grid-2 {
-  grid-template-columns: repeat(2, 1fr);
-}
-
-.contact-grid-3 {
-  grid-template-columns: repeat(3, 1fr);
-}
-
-.contact-grid-4 {
-  grid-template-columns: repeat(4, 1fr);
-}
-
-.contact-kicker {
-  color: #ffcc00;
-  font-size: 13px;
-  font-weight: 900;
-  margin: 0 0 10px;
-  letter-spacing: 0.02em;
-}
-
-.contact-stats {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
-  margin: 0 0 70px;
-}
-
-.contact-stat {
-  background:
-    radial-gradient(circle at top left, rgba(255,204,0,0.11), transparent 34%),
-    #101010;
-  border: 1px solid rgba(255,204,0,0.16);
-  border-radius: 16px;
-  padding: 18px;
-}
-
-.contact-stat strong {
-  display: block;
-  color: #ffcc00;
-  font-size: 26px;
-  margin-bottom: 8px;
-}
-
-.contact-stat span {
-  color: #ccc;
-  line-height: 1.6;
-  font-size: 14px;
-}
-
-.contact-answer-box {
-  background:
-    radial-gradient(circle at top left, rgba(255,204,0,0.13), transparent 34%),
-    linear-gradient(180deg, rgba(255,204,0,0.08), rgba(255,204,0,0.025));
-  border: 1px solid rgba(255,204,0,0.28);
-  border-left: 4px solid #ffcc00;
-  border-radius: 20px;
-  padding: 28px;
-}
-
-.contact-answer-box p {
-  color: #ddd;
-  line-height: 1.86;
-}
-
-.contact-warning-box {
-  border-left: 4px solid #ffcc00;
-  background:
-    radial-gradient(circle at top left, rgba(255,204,0,0.1), transparent 36%),
-    #101010;
-}
-
-.contact-table-wrap {
-  overflow-x: auto;
-  margin-top: 28px;
-  border: 1px solid rgba(255,255,255,0.1);
-  border-radius: 16px;
-}
-
-.contact-table {
-  width: 100%;
-  border-collapse: collapse;
-  min-width: 860px;
-  background: #111;
-}
-
-.contact-table th,
-.contact-table td {
-  padding: 15px;
-  text-align: left;
-  vertical-align: top;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
-  color: #ccc;
-  line-height: 1.65;
-  font-size: 14px;
-}
-
-.contact-table th {
-  color: #ffcc00;
-  background: rgba(255,204,0,0.06);
-  font-weight: 900;
-}
-
-.contact-table tr:last-child td {
-  border-bottom: none;
-}
-
-.contact-table a,
-.contact-method-card a,
-.contact-note-box a,
-.contact-warning-box a,
-.contact-faq-box a {
-  color: #ffcc00;
-  font-weight: 900;
-  text-decoration: none;
-}
-
-.contact-price {
-  color: #ffcc00;
-  font-size: 28px;
-  font-weight: 900;
-  margin: 8px 0 14px;
-}
-
-.contact-tag-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 14px;
-}
-
-.contact-tag {
-  display: inline-block;
-  border: 1px solid rgba(255,255,255,0.14);
-  border-radius: 999px;
-  padding: 6px 9px;
-  color: #ddd;
-  background: rgba(255,255,255,0.04);
-  font-size: 12px;
-  font-weight: 800;
-}
-
-.contact-process-number {
-  display: inline-grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: #ffcc00;
-  color: #000;
-  font-weight: 900;
-  margin-bottom: 14px;
-}
-
-.contact-form-box {
-  background:
-    radial-gradient(circle at top left, rgba(255,204,0,0.12), transparent 34%),
-    #101010;
-  border: 1px solid rgba(255,204,0,0.2);
-}
-
-.contact-form-placeholder {
-  margin-top: 20px;
-  padding: 26px;
-  border: 1px dashed rgba(255,204,0,0.36);
-  border-radius: 18px;
-  background: rgba(255,204,0,0.04);
-}
-
-.contact-related-card {
-  display: block;
-  color: #fff;
-  text-decoration: none;
-  transition: transform 0.18s ease, border-color 0.18s ease;
-}
-
-.contact-related-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(255,204,0,0.42);
-}
-
-.contact-related-card strong {
-  display: block;
-  color: #fff;
-  font-size: 19px;
-  margin-bottom: 9px;
-}
-
-.contact-final {
-  text-align: center;
-  padding: 46px 26px;
-  border: 1px solid rgba(255,204,0,0.24);
-  border-radius: 24px;
-  background:
-    radial-gradient(circle at top, rgba(255,204,0,0.15), transparent 34%),
-    #101010;
-}
-
-.contact-final p {
-  color: #ccc;
-  line-height: 1.86;
-  max-width: 850px;
-  margin: 12px auto 0;
-}
-
-.contact-disclaimer {
-  background: #0d0d0d;
-  border: 1px solid rgba(255,255,255,0.09);
-  border-radius: 16px;
-  padding: 20px;
-  color: #aaa;
-  font-size: 14px;
-  line-height: 1.82;
-}
-
-.contact-mobile-sticky {
-  display: none;
-}
-
-@media (max-width: 980px) {
-  .contact-hero,
-  .contact-grid-2,
-  .contact-grid-3,
-  .contact-grid-4 {
-    grid-template-columns: 1fr;
-  }
-
-  .contact-stats {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media (max-width: 640px) {
-  .contact-page {
-    padding: 28px 16px 104px;
-  }
-
-  .contact-breadcrumb {
-    padding: 0 16px;
-  }
-
-  .contact-hero {
-    gap: 24px;
-  }
-
-  .contact-lead {
-    font-size: 18px;
-  }
-
-  .contact-btn-main,
-  .contact-btn-sub,
-  .contact-btn-dark {
-    box-sizing: border-box;
-    width: 100%;
-    text-align: center;
-  }
-
-  .contact-stats {
-    grid-template-columns: 1fr;
-  }
-
-  .contact-card,
-  .contact-hero-card,
-  .contact-note-box,
-  .contact-warning-box,
-  .contact-license-card,
-  .contact-related-card,
-  .contact-method-card,
-  .contact-process-card,
-  .contact-faq-box,
-  .contact-form-box,
-  .contact-answer-box,
-  .contact-final,
-  .contact-disclaimer {
-    padding: 20px;
-  }
-
-  .contact-form-placeholder {
-    padding: 20px;
-  }
-
-  .contact-mobile-sticky {
-    position: fixed;
-    z-index: 60;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-    padding: 9px 12px;
-    background: rgba(5,5,5,0.92);
-    border-top: 1px solid rgba(255,255,255,0.12);
-    backdrop-filter: blur(10px);
-  }
-
-  .contact-mobile-sticky a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-    min-height: 44px;
-    margin: 0;
-    text-align: center;
-    padding: 11px 10px;
-    border-radius: 10px;
-    font-size: 13px;
-    font-weight: 900;
-    text-decoration: none;
-  }
-
-  .contact-mobile-sticky .email {
-    background: #ffcc00;
-    color: #000;
-  }
-
-  .contact-mobile-sticky .pricing {
-    background: #151515;
-    color: #fff;
-    border: 1px solid rgba(255,255,255,0.16);
-  }
+@media(max-width:375px) {
+  .ct-wrap, .ct-hero-inner { width:calc(100% - 30px); }
+  .ct-hero .ct-btn, .ct-template .ct-btn { font-size:13px; gap:5px; padding-inline:7px; }
+  .ct-hero .ct-lead { font-size:15px; }
+  .ct-address a { font-size:13px; }
+  .ct-address .ct-copy { margin-left:auto; padding-inline:4px; }
+  .ct-shortcuts a { font-size:12px; }
+  .ct-template { padding:14px; }
+  .ct-template .ct-btn svg { display:none; }
 }
 </style>
 
@@ -599,7 +301,7 @@ form-action 'self';
   "@type": "ContactPage",
   "name": "Music Licensing Contact and Sync License Requests",
   "url": "https://nanashino-chan.github.io/site/contact.html",
-  "description": "Contact Nanashino-chan for commercial lo-fi music licensing, sync license requests, paid advertising, brand campaigns, client work, AI videos, and custom licensing.",
+  "description": "Contact Nanashino-chan directly for Lo-Fi music licensing, sync requests and quotes for videos, ads and brand campaigns. Inquiries welcome in English or Japanese.",
   "mainEntity": {
     "@type": "Organization",
     "name": "Nanashino-chan",
@@ -609,7 +311,10 @@ form-action 'self';
       "@type": "ContactPoint",
       "contactType": "music licensing inquiries",
       "email": "nanashinochannel774@gmail.com",
-      "availableLanguage": ["English", "Japanese"]
+      "availableLanguage": [
+        "English",
+        "Japanese"
+      ]
     }
   },
   "about": [
@@ -634,10 +339,9 @@ form-action 'self';
       "name": "Client work music licensing"
     }
   ],
-  "image": "https://nanashino-chan.github.io/site/images/infographics/music-licensing-process.webp"
+  "image": "https://nanashino-chan.github.io/site/hero-contact-studio.webp"
 }
 </script>
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -647,7 +351,7 @@ form-action 'self';
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://nanashino-chan.github.io/site/index.html"
+      "item": "https://nanashino-chan.github.io/site/"
     },
     {
       "@type": "ListItem",
@@ -658,7 +362,6 @@ form-action 'self';
   ]
 }
 </script>
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -666,48 +369,73 @@ form-action 'self';
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I contact Nanashino-chan for commercial music licensing?",
+      "name": "Can I ask for help before buying a license?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. You can contact Nanashino-chan for commercial lo-fi music licensing, sync license requests, YouTube videos, paid social ads, brand campaigns, client projects, AI videos, and custom licensing."
+        "text": "Yes. Send the track title or a link, a short description of your project and where it will appear. If you are still choosing music, tell me what the video should feel like."
       }
     },
     {
       "@type": "Question",
-      "name": "What information should I include in a music licensing request?",
+      "name": "Can I use a track from Instagram, TikTok or YouTube in a video?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Please include the track title or URL, project type, platform, usage period, brand or company name, client name if applicable, whether the use involves paid advertising, and any launch schedule or preview URL."
+        "text": "Tell me which platform you plan to use and whether the post is personal, monetized, sponsored or for a business. A track appearing in a platform’s music library does not by itself confirm permission for a brand campaign, client project, paid ad or use on another platform."
       }
     },
     {
       "@type": "Question",
-      "name": "Can agencies and brands request sync licensing?",
+      "name": "What should an agency include for a client project?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Agencies, brands, marketers, and production teams can request sync licenses for paid ads, social campaigns, client work, product videos, website videos, sponsored content, and other commercial online projects."
+        "text": "Name the brand or end client and the publisher. Include the platforms, territories, launch date, duration and number of versions. Mention whether the client will boost a post or run ads from a creator’s account."
       }
     },
     {
       "@type": "Question",
-      "name": "Does a license guarantee that no Content ID claim will ever appear?",
+      "name": "Can I request a sync license for paid ads or sponsored content?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. A license clarifies permission from the rights holder within the stated scope, but it does not guarantee platform behavior, Content ID outcomes, ad approval, monetization approval, regional catalog behavior, account settings, or future platform policy changes."
+        "text": "Yes. Share the campaign dates, platforms, territories and planned distribution. The Advertising & Campaign License is listed as a Sync License in the store. Ask about custom terms if the campaign extends beyond a listed plan."
       }
     },
     {
       "@type": "Question",
-      "name": "Which license options are currently available?",
+      "name": "Which license options are available?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nanashino-chan offers a $19 Personal Use License, a $300 Portfolio Commercial License subject to portfolio-reference approval, a $500 Commercial Creator License, and Sync License terms from $500 for one month to $5,000 for perpetual use. Custom licensing and optional campaign add-ons are also available when required."
+        "text": "Personal Use, Commercial Creator, Portfolio Commercial and Advertising & Campaign (Sync) licenses are available for different uses. The portfolio rate requires prior approval. The license page lists terms, fees and optional add-ons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my video includes AI-generated visuals?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Describe the video, how you plan to add the music and where the finished work will appear. Include any automated production steps so I can review the intended use of the recording."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a license prevent all YouTube Content ID claims?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A license documents permission for the uses it covers. YouTube may still issue a claim. If you receive one, email the video URL, the track title and your license details so I can review it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about games, apps, TV, film or in-store playback?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Please request a custom review before use. Include the distribution channels, regions and dates. This also applies to public events, template resale, exclusivity, political advertising and large-scale campaigns."
       }
     }
   ]
 }
 </script>
 
+<!-- Google Analytics delayed loading -->
 <script>
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
@@ -951,611 +679,293 @@ window.addEventListener('mousemove', loadGA, { once:true });
 })();
 </script>
 
-<div class="contact-mobile-sticky" aria-label="Quick mobile contact actions">
-  <a href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan" class="email">Email</a>
-  <a href="/site/licensing.html#pricing" class="pricing">Pricing</a>
-</div>
 
-<div class="contact-breadcrumb">
-  <a href="/site/index.html">Home</a> →
-  Contact
-</div>
+<main class="ct">
+  <section class="ct-hero" aria-labelledby="contact-title">
+    <img class="ct-hero-art" src="/site/hero-contact-studio.webp" width="2000" height="800"
+         alt="Nanashino-chan at her laptop in a sunlit Tokyo music studio, with blue headphones around her neck." fetchpriority="high" loading="eager">
+    <div class="ct-hero-inner">
+      <div class="ct-hero-copy">
+        <p class="ct-kicker">Nanashino-chan &nbsp; / &nbsp; Contact</p>
+        <h1 id="contact-title">Get in Touch <span>Music licensing &amp; sync</span></h1>
+        <p class="ct-lead">Tell me about your video, brand or campaign. I’ll help you choose a license for the music.</p>
+        <p class="ct-ja" lang="ja">楽曲の使用やお見積もりのご相談は、日本語でもどうぞ。</p>
+        <div class="ct-actions">
+          <a href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan" class="ct-btn ct-gold"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg> Send Email</a>
+          <a href="/site/licensing.html#pricing" class="ct-btn">View Pricing <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+        <div class="ct-address">
+          <a id="email-address" href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan">nanashinochannel774@gmail.com</a>
+          <button type="button" class="ct-copy" data-copy="email-address" aria-label="Copy email address" hidden><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h.5"/></svg><span>Copy</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<main class="contact-page">
-
-<section class="contact-hero">
-
-  <div>
-
-
-<p class="contact-eyebrow">
-  Direct licensing｜sync requests｜brand campaigns｜client work｜paid ads
-</p>
-
-<h1>Contact Nanashino-chan for Music Licensing</h1>
-
-<p class="contact-lead">
-  Request clear permission for commercial videos, client projects, paid social ads, brand campaigns, AI videos, YouTube content, and other visual media using Nanashino-chan music.
-</p>
-
-<p class="contact-sub">
-  Send your project details when you need help choosing a Commercial Creator License, Sync License, Portfolio Commercial License, or custom agreement before publishing.
-  <br>
-  商用動画、広告、クライアント案件、ブランドキャンペーン、AI動画、YouTube・SNS動画での音楽利用について、用途に合うライセンスをご案内します。
-</p>
-
-<div class="contact-cta-row">
-  <a href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan" class="contact-btn-main">Send Email Inquiry</a>
-  <a href="/site/licensing.html#pricing" class="contact-btn-sub">View License Pricing</a>
-  <a href="/site/pages/recommended-tracks-for-commercial-video-use.html" class="contact-btn-dark">Preview Tracks</a>
-</div>
-
-
+  <div class="ct-shortcuts">
+    <div class="ct-wrap" role="navigation" aria-label="Contact shortcuts">
+      <a href="#contact-form"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg><span>Email Template</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      <a href="/site/pages/recommended-tracks-for-commercial-video-use.html"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9 17V5l12-3v12M9 9l12-3"/><ellipse cx="5.7" cy="18" rx="3.3" ry="2.6"/><ellipse cx="17.7" cy="15" rx="3.3" ry="2.6"/></svg><span>Preview Tracks</span><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      <a href="https://www.linkedin.com/in/nanashino-chan/" target="_blank" rel="noopener noreferrer"><img src="/site/linkedin.png" width="21" height="21" alt=""><span>LinkedIn</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
   </div>
 
-  <aside class="contact-hero-card">
+  <div class="ct-wrap">
+    <section id="contact-form" class="ct-section ct-inquiry" aria-labelledby="send-title">
+      <div>
+        <p class="ct-kicker">Licensing inquiries</p>
+        <h2 id="send-title">What to Send</h2>
+        <p class="ct-intro">I handle licensing for the recordings and compositions directly. Share what you know so far, in English or Japanese.</p>
+        <ol class="ct-steps">
+          <li><h3>Your project</h3><p>What are you making, and who will publish it? Include the brand, client or channel if you have one.</p></li>
+          <li><h3>The music</h3><p>Send a title, ISRC or link. Still looking? Describe the mood or <a href="/site/catalog/">browse the B2B catalog</a>.</p></li>
+          <li><h3>Where and when</h3><p>List the platforms, countries, start date and duration. Mention any sponsorship, ads or boosted posts.</p></li>
+        </ol>
+        <p class="ct-ja" lang="ja">企画の概要、曲名、掲載媒体、使用期間、広告配信の有無を、わかる範囲でお知らせください。選曲のご相談も承ります。</p>
+      </div>
+      <div class="ct-template">
+        <div class="ct-template-head">
+          <h3>Email Template</h3>
+          <div class="ct-language" role="group" aria-label="Template language" hidden>
+            <button type="button" data-lang="en" aria-pressed="true" aria-controls="draft-en">English</button>
+            <button type="button" data-lang="ja" lang="ja" aria-pressed="false" aria-controls="draft-ja">日本語</button>
+          </div>
+        </div>
+        <div id="draft-en" class="ct-draft" lang="en">
+          <p class="ct-subject"><strong>Subject</strong> Music Licensing Inquiry - Nanashino-chan</p>
+          <div id="body-en" class="ct-body">Hi Nanashino-chan,
 
+Could you recommend a license and quote for this project?
 
-<h2>Best for</h2>
+Project and client or channel:
+Track title, ISRC or link:
+Platforms and countries:
+Launch date and duration:
+Paid promotion or sponsorship:
+Brief or preview link (optional):
 
-<p>
-  This contact page is for creators, brands, agencies, production teams, editors, marketers, and businesses that need clear permission before using music in public-facing content.
-</p>
+Thank you,
+[Your name]</div>
+          <div class="ct-actions">
+            <a class="ct-btn ct-gold" href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan&amp;body=Hi%20Nanashino-chan%2C%0D%0A%0D%0ACould%20you%20recommend%20a%20license%20and%20quote%20for%20this%20project%3F%0D%0A%0D%0AProject%20and%20client%20or%20channel%3A%0D%0ATrack%20title%2C%20ISRC%20or%20link%3A%0D%0APlatforms%20and%20countries%3A%0D%0ALaunch%20date%20and%20duration%3A%0D%0APaid%20promotion%20or%20sponsorship%3A%0D%0ABrief%20or%20preview%20link%20%28optional%29%3A%0D%0A%0D%0AThank%20you%2C%0D%0A%5BYour%20name%5D"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg> Open Draft</a>
+            <button type="button" class="ct-btn" data-copy="body-en" hidden><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h.5"/></svg><span>Copy Text</span></button>
+          </div>
+          <p class="ct-note">Review and edit the draft in your email app before sending.</p>
+        </div>
+        <div id="draft-ja" class="ct-draft" lang="ja">
+          <p class="ct-subject"><strong>件名</strong> 楽曲利用のご相談 - Nanashino-chan</p>
+          <div id="body-ja" class="ct-body">Nanashino-chan ご担当者様
 
-<ul class="contact-list">
-  <li>✔ Commercial creator videos and monetized content</li>
-  <li>✔ Brand videos, product videos, and client work</li>
-  <li>✔ Paid social ads and campaign assets</li>
-  <li>✔ AI videos, SaaS demos, and business videos</li>
-  <li>✔ Sync license or custom license questions</li>
-  <li>✔ License scope confirmation before publishing</li>
-</ul>
+以下の企画で楽曲の使用を検討しています。
+適したライセンスとお見積もりをお願いします。
 
+企画内容・企業名またはチャンネル名：
+曲名・ISRC・楽曲URLのいずれか：
+掲載媒体・対象地域：
+公開予定日・使用期間：
+広告配信・スポンサーの有無：
+企画書や参考動画のURL（任意）：
 
-  </aside>
+よろしくお願いいたします。
+［お名前］</div>
+          <div class="ct-actions">
+            <a class="ct-btn ct-gold" href="mailto:nanashinochannel774@gmail.com?subject=%E6%A5%BD%E6%9B%B2%E5%88%A9%E7%94%A8%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87%20-%20Nanashino-chan&amp;body=Nanashino-chan%20%E3%81%94%E6%8B%85%E5%BD%93%E8%80%85%E6%A7%98%0D%0A%0D%0A%E4%BB%A5%E4%B8%8B%E3%81%AE%E4%BC%81%E7%94%BB%E3%81%A7%E6%A5%BD%E6%9B%B2%E3%81%AE%E4%BD%BF%E7%94%A8%E3%82%92%E6%A4%9C%E8%A8%8E%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%80%82%0D%0A%E9%81%A9%E3%81%97%E3%81%9F%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%81%A8%E3%81%8A%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%0D%0A%0D%0A%E4%BC%81%E7%94%BB%E5%86%85%E5%AE%B9%E3%83%BB%E4%BC%81%E6%A5%AD%E5%90%8D%E3%81%BE%E3%81%9F%E3%81%AF%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E5%90%8D%EF%BC%9A%0D%0A%E6%9B%B2%E5%90%8D%E3%83%BBISRC%E3%83%BB%E6%A5%BD%E6%9B%B2URL%E3%81%AE%E3%81%84%E3%81%9A%E3%82%8C%E3%81%8B%EF%BC%9A%0D%0A%E6%8E%B2%E8%BC%89%E5%AA%92%E4%BD%93%E3%83%BB%E5%AF%BE%E8%B1%A1%E5%9C%B0%E5%9F%9F%EF%BC%9A%0D%0A%E5%85%AC%E9%96%8B%E4%BA%88%E5%AE%9A%E6%97%A5%E3%83%BB%E4%BD%BF%E7%94%A8%E6%9C%9F%E9%96%93%EF%BC%9A%0D%0A%E5%BA%83%E5%91%8A%E9%85%8D%E4%BF%A1%E3%83%BB%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B5%E3%83%BC%E3%81%AE%E6%9C%89%E7%84%A1%EF%BC%9A%0D%0A%E4%BC%81%E7%94%BB%E6%9B%B8%E3%82%84%E5%8F%82%E8%80%83%E5%8B%95%E7%94%BB%E3%81%AEURL%EF%BC%88%E4%BB%BB%E6%84%8F%EF%BC%89%EF%BC%9A%0D%0A%0D%0A%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%0D%0A%EF%BC%BB%E3%81%8A%E5%90%8D%E5%89%8D%EF%BC%BD"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg> 下書きを開く</a>
+            <button type="button" class="ct-btn" data-copy="body-ja" hidden><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5.5V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h.5"/></svg><span>本文をコピー</span></button>
+          </div>
+          <p class="ct-note">メールアプリで内容を編集し、ご自身で送信してください。</p>
+        </div>
+      </div>
+    </section>
 
-</section>
+    <section class="ct-section" id="license-options" aria-labelledby="plans-title">
+      <p class="ct-kicker">License options</p>
+      <div class="ct-line">
+        <h2 id="plans-title">Which License Fits?</h2>
+        <a class="ct-more" href="/site/licensing.html#pricing">Compare all plans <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <p class="ct-intro">Prices are in USD. Check the selected recording, platforms and term before purchase.</p>
+      <div class="ct-plans">
+        <article>
+          <h3>Personal Use</h3>
+          <strong>$19</strong>
+          <p>Eligible personal, non-commercial projects. Excludes business videos, ads and client work.</p>
+          <a class="ct-more" href="https://nanashinochan.gumroad.com/l/jmzek" target="_blank" rel="noopener noreferrer" aria-label="View on Gumroad for Personal Use">View on Gumroad <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </article>
+        <article>
+          <h3>Commercial Creator</h3>
+          <strong>$500</strong>
+          <p>Eligible monetized videos, organic business posts, product demos and website videos without paid promotion.</p>
+          <a class="ct-more" href="https://nanashinochan.gumroad.com/l/qhjyhg" target="_blank" rel="noopener noreferrer" aria-label="View on Gumroad for Commercial Creator">View on Gumroad <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </article>
+        <article>
+          <h3>Portfolio Commercial</h3>
+          <strong>$300</strong>
+          <p>Commercial Creator terms at a partner rate. Requires approval and permission to feature the work in a public portfolio or case study.</p>
+          <a class="ct-more" href="mailto:nanashinochannel774@gmail.com?subject=Portfolio%20Commercial%20License%20Request%20-%20Nanashino-chan"  aria-label="Request review for Portfolio Commercial">Request review <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </article>
+        <article>
+          <h3>Advertising &amp; Campaign</h3>
+          <strong>$500–$5,000</strong>
+          <p>Listed as a Sync License. For paid ads, boosted posts and sponsored campaigns within the agreed scope.</p>
+          <a class="ct-more" href="/site/licensing.html#pricing"  aria-label="View sync terms for Advertising &amp; Campaign">View sync terms <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </article>
+      </div>
+      <details class="ct-terms">
+        <summary>Sync terms and optional add-ons</summary>
+        <p>One month costs $500, three months $1,200, one year $3,000 and perpetual use $5,000 within the licensed scope. Optional add-ons include multi-platform use ($500) and ad whitelisting ($300). Please confirm which apply to your campaign.</p>
+      </details>
+      <p class="ct-note">For other uses or a custom quote, <a href="#contact-form">start with the email template</a>.</p>
+    </section>
 
-<section class="contact-stats" aria-label="Contact page licensing highlights">
+    <section class="ct-section ct-faq" aria-labelledby="questions-title">
+      <div>
+        <p class="ct-kicker">Before you publish</p>
+        <h2 id="questions-title">Licensing FAQ</h2>
+        <p class="ct-intro">Planning a campaign or delivering work to a client? Send the brief before publishing so I can check the proposed use.</p>
+        <p class="ct-ja" lang="ja">SNSで選べる音源でも、広告や企業案件での利用には、用途に応じた許諾の確認が必要です。</p>
+        <a class="ct-more" href="/site/faq.html">More questions <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <div class="ct-answers">
+        <details>
+          <summary>Can I ask for help before buying a license?</summary>
+          <p>Yes. Send the track title or a link, a short description of your project and where it will appear. If you are still choosing music, tell me what the video should feel like.</p>
+        </details>
+        <details>
+          <summary>Can I use a track from Instagram, TikTok or YouTube in a video?</summary>
+          <p>Tell me which platform you plan to use and whether the post is personal, monetized, sponsored or for a business. A track appearing in a platform’s music library does not by itself confirm permission for a brand campaign, client project, paid ad or use on another platform.</p>
+        </details>
+        <details>
+          <summary>What should an agency include for a client project?</summary>
+          <p>Name the brand or end client and the publisher. Include the platforms, territories, launch date, duration and number of versions. Mention whether the client will boost a post or run ads from a creator’s account.</p>
+        </details>
+        <details>
+          <summary>Can I request a sync license for paid ads or sponsored content?</summary>
+          <p>Yes. Share the campaign dates, platforms, territories and planned distribution. The Advertising &amp; Campaign License is listed as a Sync License in the store. Ask about custom terms if the campaign extends beyond a listed plan.</p>
+        </details>
+        <details>
+          <summary>Which license options are available?</summary>
+          <p>Personal Use, Commercial Creator, Portfolio Commercial and Advertising &amp; Campaign (Sync) licenses are available for different uses. The portfolio rate requires prior approval. The license page lists terms, fees and optional add-ons.</p>
+        </details>
+        <details>
+          <summary>What if my video includes AI-generated visuals?</summary>
+          <p>Describe the video, how you plan to add the music and where the finished work will appear. Include any automated production steps so I can review the intended use of the recording.</p>
+        </details>
+        <details>
+          <summary>Does a license prevent all YouTube Content ID claims?</summary>
+          <p>No. A license documents permission for the uses it covers. YouTube may still issue a claim. If you receive one, email the video URL, the track title and your license details so I can review it.</p>
+        </details>
+        <details>
+          <summary>What about games, apps, TV, film or in-store playback?</summary>
+          <p>Please request a custom review before use. Include the distribution channels, regions and dates. This also applies to public events, template resale, exclusivity, political advertising and large-scale campaigns.</p>
+        </details>
+      </div>
+    </section>
 
-  <div class="contact-stat">
-    <strong>2,000+</strong>
-    <span>Original Lo-Fi Tracks available across chillhop, jazzhop, Tokyo night, study, focus, café, ambient, and commercial video moods.</span>
+    <section class="ct-section ct-resources" aria-labelledby="links-title">
+      <p class="ct-kicker">For creators and teams</p>
+      <h2 id="links-title">Music &amp; Licensing Resources</h2>
+      <div class="ct-groups">
+        <div>
+          <h3>Explore the music</h3>
+          <a href="/site/works.html">Public video examples <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a href="/site/pages/recommended-tracks-for-commercial-video-use.html">Recommended tracks <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a href="/site/discover.html">Find music in Discover <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+        <div>
+          <h3>Compare licenses</h3>
+          <a href="/site/licensing.html">License options <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a href="/site/license-comparison.html">License comparison <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a href="/site/pages/commercial-license-vs-sync-license.html">Commercial vs. sync <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a href="/site/pages/music-license-for-paid-social-ads.html">Paid social ads <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+        <div>
+          <h3>Prepare for release</h3>
+          <a href="/site/pages/proof-of-music-license-for-business.html">Proof of license <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a href="/site/pages/how-to-use-music-legally-on-youtube.html">Music use on YouTube <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+          <a href="/site/pages/how-to-avoid-content-id-claims.html">Content ID guide <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ct-end" aria-labelledby="end-title">
+      <p class="ct-kicker">Nanashino-chan · Tokyo</p>
+      <h2 id="end-title">Have a project in mind?</h2>
+      <p>Send a short brief or a link to your video. English and Japanese are both welcome.</p>
+      <div class="ct-actions">
+        <a class="ct-btn ct-gold" href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg> Send Email</a>
+        <a class="ct-btn" href="https://www.linkedin.com/in/nanashino-chan/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </div>
+      <a class="ct-email-link" href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan">nanashinochannel774@gmail.com</a>
+    </section>
+    <div class="ct-facts" aria-label="Project milestones">
+      <a href="/site/catalog/"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg> 2,000+ original tracks</a>
+      <a href="/site/works.html#project-history">6,500+ Shazams <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+    <aside class="ct-fine">
+      <p>This page provides general licensing information, not legal advice. Permission covers only the agreed uses. Platform rules, regional restrictions and account settings may affect playback, Content ID claims, monetization and ad approval. Reach and campaign results are not guaranteed.</p>
+      <p lang="ja">このページはライセンスに関する一般的なご案内です。法的助言を行うものではありません。許諾は合意した範囲に限られ、各サービスでの表示、収益化、広告審査、Content IDの挙動、リーチや広告効果を保証するものではありません。</p>
+    </aside>
   </div>
-
-  <div class="contact-stat">
-    <strong>5,000+</strong>
-    <span>Cumulative Shazams reached, based on an Apple Music milestone notification received on August 7, 2026.</span>
-  </div>
-
-  <div class="contact-stat">
-    <strong>Direct</strong>
-    <span>Licensing inquiries go directly to the rights-holder project for clearer scope discussion.</span>
-  </div>
-
-  <div class="contact-stat">
-    <strong>B2B</strong>
-    <span>Suitable for brand content, client projects, paid social ads, AI videos, and commercial online campaigns.</span>
-  </div>
-
-</section>
-
-<section class="contact-section contact-answer-box">
-
-  <h2>Direct Answer: When Should You Contact Nanashino-chan?</h2>
-
-  <p>
-    Contact Nanashino-chan if you are not sure whether your project needs a Personal Use License, Portfolio Commercial License, Commercial Creator License, Sync License, or Custom License.
-    This is especially important for brand videos, client work, paid ads, sponsored content, business social media, product demos, AI-generated videos, and campaign use.
-  </p>
-
-  <p>
-    If you already know which standard license fits your use case, you can go directly to the pricing section.
-    If your project involves paid distribution, a client, an agency, a brand campaign, long-term use, unusual platforms, or uncertain rights scope, send an inquiry before publishing.
-  </p>
-
-  <div class="contact-cta-row">
-    <a href="/site/licensing.html#pricing" class="contact-btn-main">Go to License Pricing</a>
-    <a href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan" class="contact-btn-sub">Ask About Scope</a>
-  </div>
-
-</section>
-
-<section class="contact-section">
-
-  <h2>Choose the Right Contact Route</h2>
-
-  <p class="contact-section-lead">
-    Use the route that best matches your situation. Standard licenses are faster, while custom or uncertain use cases should be reviewed first.
-  </p>
-
-  <div class="contact-grid-3">
-
-
-<div class="contact-method-card">
-  <p class="contact-kicker">Fastest route</p>
-  <h3>Buy a standard license</h3>
-  <p>
-    Use this if your project clearly fits a listed license type and does not involve unusual distribution, exclusivity, broadcast, app, game, resale, or public venue use.
-  </p>
-  <a href="/site/licensing.html#pricing" class="contact-btn-main">View Pricing</a>
-</div>
-
-<div class="contact-method-card">
-  <p class="contact-kicker">Scope check</p>
-  <h3>Email a licensing inquiry</h3>
-  <p>
-    Use this if you need help choosing between commercial use, sync licensing, client work, paid advertising, campaign use, or custom permission.
-  </p>
-  <a href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan" class="contact-btn-sub">Email Inquiry</a>
-</div>
-
-<div class="contact-method-card">
-  <p class="contact-kicker">Business context</p>
-  <h3>Connect via LinkedIn</h3>
-  <p>
-    Use LinkedIn for professional context, B2B communication, brand review, agency discussion, or business relationship building.
-  </p>
-  <a href="https://www.linkedin.com/in/nanashino-chan/" target="_blank" rel="noopener noreferrer" class="contact-btn-dark contact-linkedin-btn"> 
-  <img src="/site/linkedin.png" alt="" class="contact-linkedin-icon" width="20" height="20" loading="lazy"> <span>View LinkedIn Profile</span> </a>
-</div>
-
-
-  </div>
-
-</section>
-
-<section class="contact-section">
-
-  <h2>Current License Options</h2>
-
-  <p class="contact-section-lead">
-    These are the standard Nanashino-chan license options currently used for common creator, business, and campaign situations. Final suitability depends on the actual project scope.
-  </p>
-
-  <div class="contact-grid-4">
-
-
-<div class="contact-license-card">
-  <h3>Personal Use License</h3>
-  <p class="contact-price">$19</p>
-  <p>
-    For personal, non-commercial use. Not for business videos, paid ads, client work, sponsored content, or brand campaigns.
-  </p>
-  <div class="contact-tag-list">
-    <span class="contact-tag">Personal</span>
-    <span class="contact-tag">Non-commercial</span>
-  </div>
-  <div class="contact-cta-row">
-    <a href="https://nanashinochan.gumroad.com/l/jmzek" target="_blank" rel="noopener noreferrer" class="contact-btn-dark">Open Gumroad</a>
-  </div>
-</div>
-
-<div class="contact-license-card">
-  <h3>Portfolio Commercial License</h3>
-  <p class="contact-price">$300</p>
-  <p>
-    A partner-rate commercial option for eligible non-ad projects when approved public portfolio or case-study reference permission is provided.
-  </p>
-  <div class="contact-tag-list">
-    <span class="contact-tag">Commercial</span>
-    <span class="contact-tag">Portfolio approval</span>
-  </div>
-  <div class="contact-cta-row">
-    <a href="mailto:nanashinochannel774@gmail.com?subject=Portfolio%20Commercial%20License%20Request%20-%20Nanashino-chan" class="contact-btn-dark">Request Review</a>
-  </div>
-</div>
-
-<div class="contact-license-card">
-  <h3>Commercial Creator License</h3>
-  <p class="contact-price">$500</p>
-  <p>
-    For suitable commercial creator videos, monetized content, organic business videos, product demos, website videos, and non-ad online use.
-  </p>
-  <div class="contact-tag-list">
-    <span class="contact-tag">Commercial</span>
-    <span class="contact-tag">Organic video</span>
-  </div>
-  <div class="contact-cta-row">
-    <a href="https://nanashinochan.gumroad.com/l/qhjyhg" target="_blank" rel="noopener noreferrer" class="contact-btn-dark">Open Gumroad</a>
-  </div>
-</div>
-
-<div class="contact-license-card">
-  <h3>Sync License</h3>
-  <p class="contact-price">$500–$5,000</p>
-  <p>
-    For paid ads, boosted posts, sponsored campaigns, client advertising, and promotional distribution. Terms: 1 month, 3 months, 1 year, or perpetual.
-  </p>
-  <div class="contact-tag-list">
-    <span class="contact-tag">Sync</span>
-    <span class="contact-tag">Paid campaigns</span>
-  </div>
-  <div class="contact-cta-row">
-    <a href="/site/licensing.html#pricing" class="contact-btn-dark">View Sync Options</a>
-  </div>
-</div>
-
-
-  </div>
-
-  <div class="contact-warning-box" style="margin-top:22px;">
-    <h3>Custom license may be required</h3>
-    <p>
-      TV, cinema, games, apps, public venue playback, store playback, template resale, exclusive use, long-term campaigns, large-scale media use, political advertising, or unclear distribution should be reviewed as a custom license inquiry.
-    </p>
-    <p>
-      Optional campaign terms include a Multi-Platform Add-on ($500) and Ad Whitelisting Add-on ($300). Final suitability depends on the platforms, duration, assets, territory, and distribution method.
-    </p>
-  </div>
-
-</section>
-
-<section class="contact-section">
-
-  <h2>What to Include in Your Request</h2>
-
-  <p class="contact-section-lead">
-    Clear project information makes it easier to confirm whether your use fits a standard license or requires sync licensing or custom permission.
-  </p>
-
-  <div class="contact-grid-3">
-
-
-<div class="contact-process-card">
-  <span class="contact-process-number">1</span>
-  <h3>Project and publisher</h3>
-  <p>
-    Include the project name, brand name, company name, creator channel, agency name, client name, or production context.
-  </p>
-</div>
-
-<div class="contact-process-card">
-  <span class="contact-process-number">2</span>
-  <h3>Track details</h3>
-  <p>
-    Include the track title, YouTube URL, streaming URL, Gumroad license product, or reference page if you already know which music you want to use.
-  </p>
-</div>
-
-<div class="contact-process-card">
-  <span class="contact-process-number">3</span>
-  <h3>Usage platforms</h3>
-  <p>
-    Mention YouTube, Instagram, TikTok, Facebook, LinkedIn, X, websites, landing pages, ad networks, internal use, or other distribution channels.
-  </p>
-</div>
-
-<div class="contact-process-card">
-  <span class="contact-process-number">4</span>
-  <h3>Commercial scope</h3>
-  <p>
-    Clarify whether the content is personal, monetized, business-owned, client work, sponsored content, paid social, or a campaign asset.
-  </p>
-</div>
-
-<div class="contact-process-card">
-  <span class="contact-process-number">5</span>
-  <h3>Period and territory</h3>
-  <p>
-    Include the publication date, campaign start and end dates, requested usage period, target countries or regions, and whether long-term use is expected.
-  </p>
-</div>
-
-<div class="contact-process-card">
-  <span class="contact-process-number">6</span>
-  <h3>Preview or reference</h3>
-  <p>
-    Add a draft link, public URL, campaign brief, creative reference, video description, or short explanation of how the music will be used.
-  </p>
-</div>
-
-
-  </div>
-
-</section>
-
-<section id="contact-form" class="contact-section">
-
-  <h2>Send Your Request</h2>
-
-  <div class="contact-form-box">
-
-
-<h3>Email Your Licensing Request</h3>
-
-<p>
-  Send your project details by email for a license-scope review. For B2B context, agency discussions, or professional networking, you may also connect through LinkedIn.
-</p>
-
-<div class="contact-form-placeholder">
-  <p>
-    <strong>Email:</strong>
-    <a href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan">
-      nanashinochannel774@gmail.com
-    </a>
-  </p>
-
-  <p>
-    Recommended subject line:
-    <br>
-    <strong>Music Licensing Inquiry - Nanashino-chan</strong>
-  </p>
-
-  <div class="contact-cta-row">
-    <a href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan" class="contact-btn-main">Open Email</a>
-    <a href="https://www.linkedin.com/in/nanashino-chan/" target="_blank" rel="noopener noreferrer" class="contact-btn-sub">Open LinkedIn</a>
-  </div>
-</div>
-
-<p style="margin-top:18px;">
-  日本語：商用利用、Sync License、広告、クライアント案件、ブランド動画などのお問い合わせは、プロジェクト概要・利用媒体・利用期間・広告利用の有無を添えて、メールまたはLinkedInからご連絡ください。
-</p>
-
-
-  </div>
-
-</section>
-
-<section class="contact-section contact-warning-box">
-
-  <h2>Important: Platform Audio and Commercial Licensing Are Not the Same</h2>
-
-  <p>
-    A track being available inside Instagram, TikTok, YouTube Shorts, or another platform interface does not automatically mean it is cleared for paid ads, client work, brand campaigns, business social media, website videos, or broader commercial use.
-  </p>
-
-  <p>
-    Platform-library or credit-based usage may be suitable for non-commercial or small-scale projects, but it should not be treated as a substitute for a commercial license, sync license, paid advertising license, client-work license, or brand campaign license.
-  </p>
-
-  <p>
-    日本語：SNS上で選べる音源として表示されていることと、ブランド動画・広告・クライアント案件で使えることは同じではありません。商用目的の場合は、用途に合ったライセンス確認が必要です。
-  </p>
-
-</section>
-
-<section class="contact-section">
-
-  <h2>Common Contact Scenarios</h2>
-
-  <p class="contact-section-lead">
-    These are typical situations where a direct inquiry is useful before publishing, delivering, or promoting a video.
-  </p>
-
-  <div class="contact-table-wrap">
-    <table class="contact-table">
-      <thead>
-        <tr>
-          <th>Use case</th>
-          <th>Typical concern</th>
-          <th>Suggested next step</th>
-        </tr>
-      </thead>
-
-
-  <tbody>
-    <tr>
-      <td>YouTube or social creator video</td>
-      <td>You need permission for monetized or public creator content.</td>
-      <td>Review the Commercial Creator License or send the project details if uncertain.</td>
-    </tr>
-
-    <tr>
-      <td>Business social media video</td>
-      <td>The video represents a company, brand, product, service, or organization.</td>
-      <td>Check whether commercial licensing is enough or whether campaign use changes the scope.</td>
-    </tr>
-
-    <tr>
-      <td>Client work or agency delivery</td>
-      <td>The music needs to cover the final client use, not only the editing process.</td>
-      <td>Include the client name, platforms, usage period, and whether paid media is involved.</td>
-    </tr>
-
-    <tr>
-      <td>Paid social ad or boosted post</td>
-      <td>Paid distribution usually needs broader permission than organic posting.</td>
-      <td>Review the Sync License term that matches the campaign period, or ask about custom scope.</td>
-    </tr>
-
-    <tr>
-      <td>Brand campaign or product launch</td>
-      <td>Campaigns may involve multiple assets, platforms, versions, and usage periods.</td>
-      <td>Send the campaign outline before launch.</td>
-    </tr>
-
-    <tr>
-      <td>AI video or automated content workflow</td>
-      <td>AI-generated visuals do not remove the need to license music separately.</td>
-      <td>Describe the platform, output format, business use, and distribution scope.</td>
-    </tr>
-
-    <tr>
-      <td>TV, app, game, cinema, store, event, template, or exclusive use</td>
-      <td>These uses are outside typical online creator licensing.</td>
-      <td>Send a custom license inquiry before use.</td>
-    </tr>
-  </tbody>
-</table>
-
-
-  </div>
-
-</section>
-
-<section class="contact-section">
-
-  <h2>Trust and Review Materials</h2>
-
-  <p class="contact-section-lead">
-    If you are reviewing Nanashino-chan music for a brand, agency, client, or internal approval process, these pages may help before you send a request.
-  </p>
-
-  <div class="contact-grid-3">
-
-
-<a href="/site/works.html" class="contact-related-card">
-  <strong>Works & Public Use References</strong>
-  <span>Review public social use references, visual contexts, credibility milestones, and business fit.</span>
-</a>
-
-<a href="/site/pages/recommended-tracks-for-commercial-video-use.html" class="contact-related-card">
-  <strong>Recommended Tracks for Commercial Video Use</strong>
-  <span>Preview selected tracks for brand videos, paid social ads, client work, AI videos, and commercial projects.</span>
-</a>
-
-<a href="/site/pages/proof-of-music-license-for-business.html" class="contact-related-card">
-  <strong>Proof of Music License for Business</strong>
-  <span>Understand what license documentation brands, agencies, and businesses should keep.</span>
-</a>
-
-
-  </div>
-
-</section>
-
-<section class="contact-section">
-
-  <h2>FAQ</h2>
-
-  <div class="contact-faq-box">
-
-
-<h3>Can I request a license for YouTube, TikTok, or Instagram?</h3>
-<p>
-  Yes. You can request a license for YouTube videos, YouTube Shorts, TikTok videos, Instagram Reels, Facebook videos, LinkedIn videos, X posts, and other online content. The correct license depends on whether the use is personal, monetized, business-owned, paid, sponsored, or client-based.
-</p>
-
-<h3>Can brands or agencies request a sync license?</h3>
-<p>
-  Yes. Brands, agencies, marketers, editors, and production teams can request sync licenses for ads, brand campaigns, product videos, paid social campaigns, sponsored content, and commercial online video projects.
-</p>
-
-<h3>Does a license guarantee that no Content ID claim will ever appear?</h3>
-<p>
-  No. A license clarifies permission from the rights holder within the stated scope, but it does not guarantee platform behavior, Content ID outcomes, ad approval, monetization approval, regional catalog behavior, account settings, or future platform policy changes.
-</p>
-
-<h3>Can I use Nanashino-chan music in paid ads?</h3>
-<p>
-  Paid advertising usually requires a Sync License or custom permission. Please include the campaign platform, usage period, brand or client name, territory, and whether the ad will run on YouTube, Instagram, TikTok, Facebook, LinkedIn, X, or another channel.
-</p>
-
-<h3>Can I ask which license fits before buying?</h3>
-<p>
-  Yes. If you are unsure whether your project fits the Portfolio Commercial License, Commercial Creator License, Sync License, or Custom License, send an email with your project details before purchase.
-</p>
-
-<h3>Which license options are currently available?</h3>
-<p>
-  Current options include the $19 Personal Use License, $300 Portfolio Commercial License subject to approval, $500 Commercial Creator License, and Sync License terms of $500 for 1 month, $1,200 for 3 months, $3,000 for 1 year, or $5,000 for perpetual use. Multi-Platform and Ad Whitelisting add-ons are available when needed.
-</p>
-
-
-  </div>
-
-</section>
-
-<section class="contact-section">
-
-  <h2>Related Pages</h2>
-
-  <p class="contact-section-lead">
-    Continue with these pages if you need pricing, licensing comparison, legal music use, Content ID guidance, or commercial music review materials.
-  </p>
-
-  <div class="contact-grid-3">
-
-
-<a href="/site/licensing.html#pricing" class="contact-related-card">
-  <strong>Music Licensing Pricing Guide</strong>
-  <span>Compare the current standard license options and pricing for Nanashino-chan music.</span>
-</a>
-
-<a href="/site/licensing.html" class="contact-related-card">
-  <strong>Music Licensing Options</strong>
-  <span>Review licensing paths for creators, brands, businesses, paid ads, and sync use.</span>
-</a>
-
-<a href="/site/license-comparison.html" class="contact-related-card">
-  <strong>License Comparison</strong>
-  <span>Compare different license scopes and understand which option may fit your project.</span>
-</a>
-
-<a href="/site/works.html" class="contact-related-card">
-  <strong>Works & Public Use References</strong>
-  <span>Review public visual-use contexts, credibility milestones, and business fit.</span>
-</a>
-
-<a href="/site/faq.html" class="contact-related-card">
-  <strong>Music Licensing FAQ</strong>
-  <span>Read answers about licensing, commercial use, Content ID, social media music, and sync use.</span>
-</a>
-
-<a href="/site/pages/commercial-license-vs-sync-license.html" class="contact-related-card">
-  <strong>Commercial License vs Sync License</strong>
-  <span>Understand the difference between organic commercial use and campaign-style sync use.</span>
-</a>
-
-<a href="/site/pages/music-license-for-paid-social-ads.html" class="contact-related-card">
-  <strong>Music License for Paid Social Ads</strong>
-  <span>Learn why paid ads, boosted posts, and campaign videos often need broader permission.</span>
-</a>
-
-<a href="/site/pages/how-to-use-music-legally-on-youtube.html" class="contact-related-card">
-  <strong>How to Use Music Legally on YouTube</strong>
-  <span>Learn practical steps for using music legally in YouTube videos and monetized content.</span>
-</a>
-
-<a href="/site/pages/how-to-avoid-content-id-claims.html" class="contact-related-card">
-  <strong>How to Avoid Content ID Claims</strong>
-  <span>Understand how licensing, documentation, and track selection can reduce uncertainty.</span>
-</a>
-
-
-  </div>
-
-</section>
-
-<section class="contact-section contact-final">
-
-  <h2>Need Music Cleared Before Publishing?</h2>
-
-  <p>
-    If your project involves commercial use, brand content, client work, paid social ads, sponsored content, AI video, or campaign publishing, confirm the license scope before release.
-  </p>
-
-  <div class="contact-cta-row" style="justify-content:center;">
-    <a href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan" class="contact-btn-main">Send Email Inquiry</a>
-    <a href="/site/licensing.html#pricing" class="contact-btn-sub">View License Pricing</a>
-    <a href="/site/pages/recommended-tracks-for-commercial-video-use.html" class="contact-btn-dark">Preview Tracks</a>
-  </div>
-
-</section>
-
-<section class="contact-section">
-
-  <div class="contact-disclaimer">
-    <p>
-      This page provides general information about Nanashino-chan music licensing, sync licensing, commercial use, paid social ads, client work, brand campaigns, AI videos, and custom licensing inquiries. It is not legal advice and does not guarantee platform behavior, Content ID outcomes, ad approval, monetization approval, reach, campaign performance, or future policy behavior.
-    </p>
-
-
-<p>
-  A Nanashino-chan license clarifies permission within the stated scope, but platforms such as YouTube, Instagram, TikTok, Facebook, LinkedIn, X, advertising systems, and DSPs may apply their own rules, detection systems, regional restrictions, account settings, and policy updates.
-</p>
-
-<p>
-  日本語：このページは、Nanashino-chanの音楽ライセンス、Sync License、商用利用、広告、クライアント案件、ブランド動画、AI動画、カスタムライセンスに関する一般的な案内です。法的助言ではなく、各プラットフォームでの表示、収益化、広告審査、Content IDの挙動、リーチ、キャンペーン成果を保証するものではありません。
-</p>
-
-
-  </div>
-
-</section>
-
+  <div id="copy-status" role="status" aria-live="polite" aria-atomic="true"></div>
 </main>
+<div class="ct-quick" role="navigation" aria-label="Quick contact actions" hidden>
+  <a class="ct-btn ct-gold" href="mailto:nanashinochannel774@gmail.com?subject=Music%20Licensing%20Inquiry%20-%20Nanashino-chan"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg> Email</a>
+  <a class="ct-btn" href="/site/licensing.html#pricing">Pricing <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</div>
+<script>
+(() => {
+  const hero = document.querySelector('.ct-hero');
+  const quick = document.querySelector('.ct-quick');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      quick.hidden = entry.isIntersecting || entry.boundingClientRect.bottom > 0;
+    });
+    observer.observe(hero);
+  }
+
+  // With scripts disabled both email templates and their mailto links remain available.
+  const picker = document.querySelector('.ct-language');
+  const choices = picker.querySelectorAll('button');
+  function showLanguage(lang) {
+    choices.forEach(option => {
+      const selected = option.dataset.lang === lang;
+      option.setAttribute('aria-pressed', String(selected));
+      document.getElementById(option.getAttribute('aria-controls')).hidden = !selected;
+    });
+  }
+  choices.forEach(option => option.addEventListener('click', () => showLanguage(option.dataset.lang)));
+  showLanguage('en');
+  picker.hidden = false;
+
+  const status = document.getElementById('copy-status');
+  let timer;
+  function notify(message, lang) {
+    clearTimeout(timer);
+    status.lang = lang;
+    status.textContent = message;
+    timer = setTimeout(() => { status.textContent = ''; }, 3200);
+  }
+  document.querySelectorAll('[data-copy]').forEach(button => {
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+      const source = document.getElementById(button.dataset.copy);
+      const japanese = button.closest('[lang]').lang === 'ja';
+      try {
+        await navigator.clipboard.writeText(source.textContent.trim());
+        const message = source.id === 'email-address' ? 'Email address copied' : 'Email template copied';
+        notify(japanese ? '本文をコピーしました' : message, japanese ? 'ja' : 'en');
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(source);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        notify(japanese ? '選択した本文を手動でコピーしてください' : 'Please copy the selected text manually.', japanese ? 'ja' : 'en');
+      }
+    });
+  });
+})();
+</script>
 
 <footer class="site-footer">
 
@@ -1579,8 +989,8 @@ window.addEventListener('mousemove', loadGA, { once:true });
 </div>
 
 <p class="footer-note">
-  🎧 Commercial-ready lo-fi music licensing available<br>
-  <a href="/site/licensing.html#pricing">▶ View licensing options</a>
+  
+  <a href="/site/licensing.html#pricing">View licensing options →</a>
 </p>
 
 
