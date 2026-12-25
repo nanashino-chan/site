@@ -3169,6 +3169,12 @@
     <priority>0.40</priority>
   </url>
   <url>
+    <loc>https://nanashino-chan.github.io/site/pt-br.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
     <loc>https://nanashino-chan.github.io/site/relax.html</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>weekly</changefreq>
