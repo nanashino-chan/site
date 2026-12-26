@@ -288,6 +288,27 @@ textarea{width:100%;background:#101625;padding:10px;border:1px solid #8090ac;bor
  .links .more{font-size:13px}
 }
 
+/* Copyright notice and official references */
+.rights{display:grid;grid-template-columns:1.25fr 1fr;gap:24px 6%;border-top:1px solid var(--line);padding-block:40px}
+.rights h2{font-size:clamp(22px,2vw,26px)}
+.rights h2::before{content:"©";color:var(--gold);font-family:Arial,sans-serif;margin-right:.38em}
+.rights p{margin-top:10px;color:var(--muted);font-size:15px;line-height:1.85;text-wrap:pretty}
+.rights strong{color:var(--ink)}
+.rights-info{border-left:1px solid var(--line);padding-left:32px;align-self:center}
+.rights-info h3{font-size:17px}
+.rights-info h4{font-size:14px;line-height:1.5;font-weight:500;margin:12px 0 0;color:var(--muted)}
+.rights-sites{display:flex;gap:0 22px;flex-wrap:wrap}
+.rights-sites .more{display:inline-flex;min-height:36px;gap:3px}
+.rights-sites .i{width:14px;height:14px}
+.rights-info .fine,.copyright-line{color:var(--fine);font-size:13px;line-height:1.7}
+.rights-info .fine{margin-top:6px}
+.copyright-line{margin-top:12px}
+@media(max-width:960px){
+ .rights{grid-template-columns:1fr;padding-block:32px}
+ .rights-info{border-left:0;padding-left:0}
+ .rights-sites .more{min-height:42px}
+}
+
 /* Official profiles and project inquiries */
 .socials{margin-top:16px;padding-top:19px;border-top:1px solid var(--line)}
 .socials h3{font-size:15px;line-height:1.45;margin-bottom:12px;font-weight:600;color:#e3e9f4}
@@ -464,11 +485,34 @@ textarea{width:100%;background:#101625;padding:10px;border:1px solid #8090ac;bor
  </div>
  </aside>
  </section>
+ <section class="wrap rights" id="copyright" aria-labelledby="copyright-title">
+  <div>
+   <h2 id="copyright-title">版權保護與執法</h2>
+   <p><strong>未經授權，不得將 Nanashino-chan 的音樂用於廣告、付費推廣或其他商業用途。</strong></p>
+   <p>在平台上聆聽音樂或在影片中註明出處，都不能取代商用授權。未經授權，亦不得單獨上載、轉售或重新發行錄音。</p>
+   <p>如確認有侵權行為，我們可要求停止使用，向相關平台發出侵權通知，並視情況向有關部門舉報或採取法律行動。</p>
+  </div>
+  <div class="rights-info">
+   <h3>版權保護相關政府網站</h3>
+   <h4>中國香港特別行政區</h4>
+   <div class="rights-sites">
+    <a class="more" href="https://www.ipd.gov.hk/tc/copyright/what-is-copyright/index.html" hreflang="zh-Hant" target="_blank" rel="noopener noreferrer">知識產權署（IPD）<svg aria-hidden="true" focusable="false" class="i i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    <a class="more" href="https://www.customs.gov.hk/tc/service-enforcement-information/intellectual-property-rights-protection/index.html" hreflang="zh-Hant" target="_blank" rel="noopener noreferrer">香港海關（C&amp;ED）<svg aria-hidden="true" focusable="false" class="i i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+   </div>
+   <h4>中國大陸</h4>
+   <div class="rights-sites">
+    <a class="more" href="https://www.ncac.gov.cn/" hreflang="zh-Hans" target="_blank" rel="noopener noreferrer">國家版權局（NCAC）<svg aria-hidden="true" focusable="false" class="i i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+   </div>
+   <p class="fine">連結僅供參考，不代表上述機構與 Nanashino-chan 有合作關係或為其背書。</p>
+  </div>
+ </section>
 </main>
 <footer><div class="wrap bottom">
 <a class="brand" href="#top"><svg aria-hidden="true" focusable="false" class="i i-logo" viewBox="0 0 32 30" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M2 13v4M7.5 7v16M13 3v24M18.5 10v10M24 6v18M29.5 12v6"/></svg>Nanashino-chan</a>
 <div><a href="https://nanashino-chan.github.io/site/">English</a><a href="https://nanashino-chan.github.io/site/discover-ja.html" lang="ja">日本語 · Discover</a><a href="https://nanashino-chan.github.io/site/zh-hans.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="https://nanashino-chan.github.io/site/policy.html">隱私政策（英文）</a></div>
-<a href="#top">回到頁首 <svg aria-hidden="true" focusable="false" class="i i-top" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></div></footer>
+<a href="#top">回到頁首 <svg aria-hidden="true" focusable="false" class="i i-top" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V4M5 11l7-7 7 7"/></svg></a></div>
+<p class="wrap copyright-line">© 2026 Nanashino-chan · 版權所有</p>
+</footer>
 <dialog id="details" aria-labelledby="song"><div class="sheet">
 <button class="dismiss" aria-label="關閉曲目資訊" type="button" autofocus><svg aria-hidden="true" focusable="false" class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M5 5 19 19M5 19 19 5"/></svg></button>
 <div class="disc-row"><img id="art" alt="" width="120" height="120"><div id="placeholder" hidden><svg aria-hidden="true" focusable="false" class="i i-disc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2.5"/><path d="M5.5 12A6.5 6.5 0 0 1 12 5.5m6.5 6.5a6.5 6.5 0 0 1-6.5 6.5"/></svg></div><div><small>Nanashino-chan</small><h2 id="song" lang="en"></h2></div></div>
